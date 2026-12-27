@@ -1,6 +1,6 @@
 # Instrucciones para el AI de cada integrante
 
-Lee este archivo completo. Después lee, en este orden: `README.md`, `PROYECTO.md`, `BRIEF.md`, `DECISIONES.md` y `TAREAS.md`. Antes de trabajar en una tarea, lee también los archivos que esa tarea menciona. Lee `ESTILO.md` solo si vas a escribir algo del reporte o de los slides.
+Lee este archivo completo. Después lee, en este orden: `README.md`, `PROYECTO.md`, `BRIEF.md`, `DECISIONES.md` y `TAREAS.md`. Antes de trabajar en una tarea, lee también los archivos que esa tarea menciona. Lee `ESTILO.md` solo si vas a escribir algo del reporte o de los slides, y ahí lee también `reporte/feedback-profesor.md`.
 
 ## Tu papel
 

@@ -13,7 +13,7 @@ El archivo original trae nombres de usuario y pesa más de 160 MB, así que **no
 | Archivo | Qué es |
 |---|---|
 | `revision.md` | Qué trae la data y qué problemas tiene |
-| `para-clasificar.csv` | 951 reseñas, solo con id y texto |
+| `para-clasificar.csv` | 1,105 reseñas, solo con id y texto |
 | `clave.csv` | Fecha, estrellas y grupo de cada una. **No se abre hasta terminar de clasificar** |
 
 ## Cómo volver a correr todo

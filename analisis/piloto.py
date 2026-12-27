@@ -20,6 +20,8 @@ INICIO, ANUNCIOS, FIN = "2025-01-01", "2026-02-09", "2026-12-24"
 MIN_PALABRAS = 5      # menos que esto casi siempre es solo "good" o "nice app"
 FRASE_MIN = 5         # palabras que debe tener una frase para contar como repetida
 REPETIDA = 20         # veces que la misma frase tiene que salir en un mes
+# palabras que se nos pasaron en el plan: "ad" en singular y "no adds" mal escrito
+ADS_EXTRA = r"\bad\b|\bno adds?\b"
 ADS = r"\bads\b|\badverts?\b|\badvertisements?\b|\badvertising\b|\bsponsored\b"
 
 d = pd.read_csv(RAW, usecols=["reviewId", "content", "score", "at", "appVersion"])
@@ -44,6 +46,7 @@ for mes, g in d[d.palabras >= FRASE_MIN].groupby("mes"):
     d.loc[g.index, "repetida"] = f.map(lambda s: bool(s & malas))
 
 d["ads"] = d["content"].str.lower().str.contains(ADS)
+d["ads_extra"] = d["content"].str.lower().str.contains(ADS_EXTRA) & ~d["ads"]
 d["despues"] = d["at"] >= ANUNCIOS
 d["baja"] = d["score"] <= 2
 
@@ -82,6 +85,14 @@ res = {
     "sin_repetidas": comparar(limpia), "con_repetidas": comparar(u),
     "sin_repetidas_ni_polemica_marzo": comparar(sin_marzo),
 }
+def ampliar(x):
+    return x.assign(ads=x.ads | x.ads_extra)
+
+dias = pd.date_range(INICIO, d["at"].max().normalize())
+res["promedio_todas"] = {"antes": round(d[~d.despues].score.mean(), 2), "despues": round(d[d.despues].score.mean(), 2)}
+res["dias"] = {"total": len(dias), "sin_resenas": len(dias.difference(pd.DatetimeIndex(d["at"].dt.normalize().unique())))}
+res["busqueda_ampliada"] = {"resenas_nuevas": int(limpia.ads_extra.sum()),
+                            "sin_repetidas": comparar(ampliar(limpia)), "con_repetidas": comparar(ampliar(u))}
 json.dump(res, open(f"{OUT}/analisis/piloto-resultados.json", "w"), indent=2)
 
 m = d.groupby("mes").agg(resenas=("score", "size"), estrellas_con_repetidas=("score", "mean"), repetidas=("repetida", "sum"))
@@ -98,6 +109,11 @@ s = pd.concat([limpia[limpia.ads].assign(grupo="menciona anuncios"),
 # orden al azar dentro de cada grupo: 1-551 mencionan anuncios, 552-951 bajas al azar
 s = s.sample(frac=1, random_state=2621).sort_values("grupo", ascending=False, kind="stable").reset_index(drop=True)
 s.insert(0, "id", range(1, len(s) + 1))
+# las de la busqueda ampliada van al final, desde el 952, para no mover las otras
+x = limpia[limpia.ads_extra & ~limpia.reviewId.isin(s.reviewId)]
+x = x.sample(frac=1, random_state=2621).assign(grupo="busqueda ampliada")
+x.insert(0, "id", range(len(s) + 1, len(s) + len(x) + 1))
+s = pd.concat([s, x], ignore_index=True)
 s["texto"] = (s["content"].str.replace(r"\S+@\S+", "[correo]", regex=True)
               .str.replace(r"https?://\S+|www\.\S+", "[link]", regex=True)
               .str.replace(r"(?<!\w)@\w+", "[usuario]", regex=True)

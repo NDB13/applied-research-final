@@ -28,15 +28,26 @@ Cada reseña trae texto, estrellas, fecha y versión de la app. **No trae país,
 | Reseñas bajas | 27,251 | 11,172 | 14,318 |
 | Bajas que mencionan anuncios | 72 (0.26%) | 62 (0.55%) | 386 (2.70%) |
 
+- La tabla usa solo reseñas de 5 palabras o más. Con todas, repetidas incluidas, el promedio va de 4.48 a 4.47, que es lo que vería alguien en OpenAI.
 - Antes contra después: χ²(1) = 19.3, p < .001, phi = .02. Es significativo pero muy pequeño.
 - De todas las que mencionan anuncios, las de 1 y 2 estrellas pasaron de 72 de 376 a 62 de 175. χ²(1) = 17.2, p < .001, phi = .18.
 - Si además se quitan las del 28 de febrero al 18 de marzo, casi no cambia: 0.26% y 0.56%.
+
+## Con la búsqueda ampliada
+
+Mark vio que no se buscaba "ad" en singular ni "no adds". Con eso salen 154 reseñas más (él contó 153, la diferencia es cómo se escribe la búsqueda).
+
+| | Antes | Después | Después, con repetidas |
+|---|---|---|---|
+| Bajas que mencionan anuncios | 88 (0.32%) | 72 (0.64%) | 396 (2.77%) |
+
+χ²(1) = 19.8, p < .001, phi = .02. La conclusión no cambia. Los números del plan son los de la primera tabla.
 
 # Problemas de la data
 
 1. **La ola de agosto de 2026.** 3,146 de 3,302 reseñas del mes tienen una frase que se repite en 20 o más reseñas. Todas son de 1 estrella y 324 mencionan anuncios. Sin ellas quedan 156 reseñas ese mes, muy pocas para sacar conclusiones de agosto.
 2. **Las palabras clave se equivocan.** También atrapan a quien usó ChatGPT para hacer un anuncio, a quien dice "false advertising" y a quien celebra que no hay anuncios. Por eso hay que leerlas.
-3. **No es todo Google Play.** El dataset parece guardar solo una parte de las reseñas de cada día, y faltan días en marzo, julio y agosto de 2026.
+3. **No es todo Google Play.** El dataset parece guardar solo una parte de las reseñas de cada día, y no hay ninguna en 157 de los 722 días. Julio y agosto de 2026 son los peores.
 4. **No hay país.** Los anuncios llegaron a cada país en un momento distinto. En el grupo "después" hay gente que todavía no los había visto.
 5. **Otra polémica casi al mismo tiempo.** El 28 de febrero, tras el acuerdo de OpenAI con el Departamento de Defensa, [las desinstalaciones en Estados Unidos subieron 295% en 1 día](https://techcrunch.com/2026/03/02/chatgpt-uninstalls-surged-by-295-after-dod-deal/).
 6. **Los anuncios se avisaron antes.** [OpenAI lo dijo el 16 de enero](https://openai.com/index/our-approach-to-advertising-and-expanding-access/), así que algunas quejas de "antes" ya son por eso.

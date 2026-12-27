@@ -12,10 +12,12 @@ Somos 4: **Jaime** (líder), **Mark**, **Nessim** y **Henry**. Cada uno trabaja 
 
 ![Estrellas por mes](analisis/graficos/estrellas-por-mes.png)
 
-- **El promedio casi no cambió** cuando llegaron los anuncios: de 4.23 a 4.19 estrellas.
+- **El promedio casi no cambió** cuando llegaron los anuncios: de 4.48 a 4.47 estrellas.
 - **En agosto de 2026 hay algo raro:** 3,146 de 3,302 reseñas repiten las mismas frases y todas son de 1 estrella. Parecen hechas con una plantilla. No podemos probar quién las puso.
 - **Quejas de 1 y 2 estrellas que mencionan anuncios:** 0.26% antes y 0.55% después. Se duplicó, pero sigue siendo muy poco.
 - **Si no quitas las repetidas, da 2.70%.** O sea, sin limpiar la data la conclusión sale casi 5 veces más grande.
+
+Buscando también "ad" y "no adds" sale parecido: 0.32% antes y 0.64% después.
 
 Son números de una primera revisión con palabras clave. Falta leer las reseñas a mano para confirmarlos. El detalle está en [data/revision.md](data/revision.md).
 
@@ -32,7 +34,8 @@ Son números de una primera revisión con palabras clave. Falta leer las reseña
 | [research/esquema.md](research/esquema.md) | Cómo se clasifica cada reseña |
 | [research/fuentes.md](research/fuentes.md) | Fuentes y para qué sirve cada una |
 | [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md) | Qué prueba responde cada hipótesis |
-| [reporte/plan.md](reporte/plan.md) | Borrador del Homework 12, en inglés |
+| [reporte/plan.md](reporte/plan.md) | El plan que se entregó, en inglés |
+| [reporte/feedback-profesor.md](reporte/feedback-profesor.md) | Qué dijo el profesor y qué hacemos con eso |
 | [ESTILO.md](ESTILO.md) | Cómo se escribe el reporte y los slides |
 | [USO-DE-AI.md](USO-DE-AI.md) | Qué AI usó cada quien |
 | [TEMAS.md](TEMAS.md) | Los otros temas que vimos, por si cambiamos |

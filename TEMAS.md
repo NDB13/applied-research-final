@@ -1,6 +1,6 @@
 # Temas posibles
 
-**Por ahora vamos con el 1.** Los demás quedan aquí por si el grupo prefiere cambiar. Lo que se ha avanzado está en `PROYECTO.md`.
+**Vamos con el 1**, que es el del plan que ya se entregó. Los demás quedan como referencia. Lo que se ha avanzado está en `PROYECTO.md`.
 
 Todos usan data que ya existe. "Comprobado" significa que se abrió la página de la data. Solo se ha descargado y analizado la data del 1.
 

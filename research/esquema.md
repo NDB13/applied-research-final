@@ -14,14 +14,14 @@ Es el instrumento del estudio. Se clasifica en inglés porque así va en el repo
 
 ## Clasificación con AI
 
-Un AI clasifica las 951 con las mismas reglas y se compara con lo hecho a mano. En el reporte se dice que lo hizo un AI. Sus códigos solo se usan en las 300 que nadie leyó (id 652 a 951).
+Un AI clasifica las 1,105 con las mismas reglas y se compara con lo hecho a mano. En el reporte se dice que lo hizo un AI. Sus códigos solo se usan en las 300 que nadie leyó (id 652 a 951).
 
 1. Lee cada reseña y decide por lo que significa. **No uses un script con palabras clave**, que es justo el error que queremos corregir.
 2. Ve en bloques de 25 y guarda después de cada bloque.
 3. Usa las mismas columnas y agrega `quote`: de 2 a 8 palabras copiadas exactamente de la reseña, las que más pesaron en `ads` o en `complaint`.
 4. No abras `data/clave.csv` ni los archivos de `clasificacion/` de otras personas.
 5. Haz la segunda vuelta en un chat nuevo, sin ver la primera. Si no son iguales, no las arregles: esa diferencia es un resultado.
-6. Corre `python analisis/revisar_clasificacion.py analisis/clasificacion/ai_1.csv 1-951`, y lo mismo con `ai_2.csv`. Corrige hasta que diga BIEN.
+6. Corre `python analisis/revisar_clasificacion.py analisis/clasificacion/ai_1.csv 1-1105`, y lo mismo con `ai_2.csv`. Corrige hasta que diga BIEN.
 7. Anota el modelo exacto en `USO-DE-AI.md`.
 
 ## Valores
@@ -49,6 +49,29 @@ Los ejemplos son inventados.
 | "Vi la propaganda en YouTube y es mentira" | `something_else` | El anuncio es de ChatGPT, no está dentro de ChatGPT |
 | "Si algún día ponen anuncios, me voy" | `complains` | Le molesta la idea. Anótalo en `notes` |
 | "Tiene pocos anuncios, me gusta" | `something_else` | Ni se queja ni dice que no hay. Anótalo en `notes` |
+
+## Las 3 quejas que se confunden
+
+El profesor pidió separarlas bien.
+
+| Lo que molesta | `ads` | `complaint` | Ejemplo inventado |
+|---|---|---|---|
+| Los anuncios | `complains` | `ads` | "Está llena de anuncios" |
+| El plan no vale lo que cuesta | `not_mentioned` | `price_limits` | "Pago y me siguen poniendo límites" |
+| Las 2 cosas juntas | `complains` | La que ocupe más. Si están iguales, la primera que aparece | "Pago y aun así salen anuncios" |
+| ChatGPT en general | `not_mentioned` | La que corresponda | "Me responde cualquier cosa" |
+
+`ads` se llena siempre que hable de anuncios, aunque la queja principal sea otra.
+
+## Si no coinciden
+
+En las 100 que leen Mark y Nessim:
+
+1. Cada uno termina las suyas antes de ver las del otro.
+2. Se mide el kappa con las respuestas originales. Ese es el que va en el reporte.
+3. Después hablan cada diferencia con estas reglas y acuerdan un valor.
+4. Si no se ponen de acuerdo, decide Jaime, también sin ver la fecha ni las estrellas.
+5. Se anota cuántas diferencias hubo en cada columna y qué regla se aclaró.
 
 ## La versión en inglés, como va en el plan
 

@@ -105,5 +105,72 @@
       "p": 3.5581598478833844e-05,
       "phi": 0.177
     }
+  },
+  "promedio_todas": {
+    "antes": 4.48,
+    "despues": 4.47
+  },
+  "dias": {
+    "total": 722,
+    "sin_resenas": 157
+  },
+  "busqueda_ampliada": {
+    "resenas_nuevas": 154,
+    "sin_repetidas": {
+      "antes": {
+        "resenas": 188965,
+        "estrellas": 4.23,
+        "bajas": 27251,
+        "ads": 491,
+        "bajas_con_ads": 88,
+        "pct_bajas_con_ads": 0.32
+      },
+      "despues": {
+        "resenas": 71037,
+        "estrellas": 4.19,
+        "bajas": 11172,
+        "ads": 214,
+        "bajas_con_ads": 72,
+        "pct_bajas_con_ads": 0.64
+      },
+      "chi_ads_en_bajas": {
+        "chi2": 19.8,
+        "p": 8.800916542804037e-06,
+        "phi": 0.023
+      },
+      "chi_bajas_en_ads": {
+        "chi2": 21.0,
+        "p": 4.595366206236233e-06,
+        "phi": 0.173
+      }
+    },
+    "con_repetidas": {
+      "antes": {
+        "resenas": 189131,
+        "estrellas": 4.24,
+        "bajas": 27259,
+        "ads": 491,
+        "bajas_con_ads": 88,
+        "pct_bajas_con_ads": 0.32
+      },
+      "despues": {
+        "resenas": 74183,
+        "estrellas": 4.06,
+        "bajas": 14318,
+        "ads": 538,
+        "bajas_con_ads": 396,
+        "pct_bajas_con_ads": 2.77
+      },
+      "chi_ads_en_bajas": {
+        "chi2": 486.9,
+        "p": 6.693486881121242e-108,
+        "phi": 0.108
+      },
+      "chi_bajas_en_ads": {
+        "chi2": 319.5,
+        "p": 1.8496527635077835e-71,
+        "phi": 0.557
+      }
+    }
   }
 }

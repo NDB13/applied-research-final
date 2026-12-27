@@ -9,9 +9,11 @@ Un estudio de marketing completo: una pregunta, datos, análisis y una recomenda
 | **Qué es** | Qué vamos a investigar y cómo | El estudio ya hecho |
 | **Para qué** | Que el profesor nos dé feedback antes de hacerlo | Es la nota del proyecto |
 | **Formato** | 4 a 6 páginas, APA 7, doble espacio, Times New Roman 12, portada y referencias | Reporte escrito, slides y presentación |
-| **Cuándo** | Lo antes posible: revisa primero los que lleguen antes | Presentación el lunes 4 de enero, 6:30 PM (Nueva York), por Zoom |
+| **Cuándo** | Ya se entregó | Presentación el lunes 4 de enero, 6:30 PM (Nueva York), por Zoom |
 
-### El plan tiene que incluir
+**Ojo con la fecha:** en el feedback del plan el profesor escribió 4 de febrero, pero el anuncio y las clases dicen 4 de enero. Hasta que Jaime lo confirme, vale el 4 de enero.
+
+### El plan tenía que incluir
 
 1. **Problema:** contexto, por qué importa, qué decisión ayuda a tomar
 2. **3 a 5 objetivos** y **2 a 3 hipótesis** o preguntas
@@ -21,6 +23,8 @@ Un estudio de marketing completo: una pregunta, datos, análisis y una recomenda
 6. **Etapas** del proyecto, en orden (las escribe Jaime)
 
 ### El proyecto final
+
+El feedback del plan está en [reporte/feedback-profesor.md](reporte/feedback-profesor.md) y hay que aplicarlo aquí.
 
 - **Reporte:** el profesor dijo que ahí está la profundidad. El syllabus pide 8 a 12 páginas en APA. No confirmó el largo ni la fecha exacta en clase.
 - **Presentación:** 20 minutos y 5 de preguntas. Presentan los 4.

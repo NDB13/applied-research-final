@@ -29,6 +29,6 @@
 ## Slides
 
 - Público: ejecutivos con poco tiempo.
-- Orden: la respuesta, por qué importa, qué encontramos, qué hacer. El método, al apéndice.
+- Orden: la respuesta, por qué importa, qué encontramos, qué hacer. El método, al apéndice. El profesor detalló la historia que quiere en [reporte/feedback-profesor.md](reporte/feedback-profesor.md).
 - 1 idea por slide y el título dice la conclusión.
 - Poco texto y gráficos grandes.

@@ -26,12 +26,14 @@ Al equipo de producto de OpenAI, que tiene que decidir si deja los anuncios en u
 - **H2:** de las reseñas que mencionan anuncios, una parte más pequeña es para celebrar que no hay.
 - **RQ1:** ¿qué tan distinta sale la conclusión si nadie quita las reseñas repetidas?
 
+**Exploratoria:** ¿las quejas vienen de gente que dice que paga? Casi nadie lo dice, así que solo se describe.
+
 ## Cómo lo hacemos
 
 1. Bajar las reseñas y limpiar la data. **Listo.**
-2. Clasificar 951 reseñas sin ver la fecha ni las estrellas. 651 se leen a mano, y un AI clasifica todas para comparar.
+2. Clasificar 1,105 reseñas sin ver la fecha ni las estrellas. 805 se leen a mano, y un AI clasifica todas para comparar.
 3. Comparar antes y después con chi-square.
-4. Repetirlo con y sin las reseñas repetidas.
+4. Repetirlo con y sin las reseñas repetidas, y comparar con otra app de AI si encontramos la data.
 5. Escribir el reporte y armar la presentación.
 
 ## Por qué es bueno
