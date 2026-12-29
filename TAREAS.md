@@ -10,7 +10,7 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 ## Mark: data y análisis
 
-- [ ] **M1. Volver a correr el código.** Sigue `data/README.md`, corre `analisis/piloto.py` y confirma que te da los mismos números de `data/revision.md`. Busca errores en el código, sobre todo en cómo se detectan las reseñas repetidas.
+- [x] **M1. Volver a correr el código.** (Mark: los números dan igual, también con la búsqueda ampliada. Está en `analisis/verificacion.md`) Sigue `data/README.md`, corre `analisis/piloto.py` y confirma que te da los mismos números de `data/revision.md`. Busca errores en el código, sobre todo en cómo se detectan las reseñas repetidas.
   - Mark ya lo corrió y los números le dieron igual. Falta subir el archivo.
   - Entrega: `analisis/verificacion.md`, con qué coincidió, qué no y qué cambiarías.
 - [ ] **M2. Clasificar las primeras 100 reseñas** (id 1 a 100) con [research/esquema.md](research/esquema.md), sin hablar con Nessim ni ver su archivo.
