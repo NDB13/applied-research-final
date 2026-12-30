@@ -27,8 +27,8 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 ## Nessim: fuentes y reporte
 
-- [ ] **N1. Leer completos los artículos** de [research/fuentes.md](research/fuentes.md). Hasta ahora solo se usó el resumen de cada uno. Confirma que lo que decimos es cierto y busca 2 o 3 más, revisados por expertos, sobre anuncios en apps o en AI.
-  - Entrega: `research/fuentes.md` actualizado, con la página de donde sale cada dato.
+- [x] **N1. Leer completos los artículos** de [research/fuentes.md](research/fuentes.md). Hasta ahora solo se usó el resumen de cada uno. Confirma que lo que decimos es cierto y busca 2 o 3 más, revisados por expertos, sobre anuncios en apps o en AI.
+  - Entrega: `research/fuentes.md` actualizado, con la página de donde sale cada dato. (Nessim: seis textos completos comprobados y dos estudios adicionales; localizadores y limitaciones documentados.)
 - [ ] **N2. Clasificar las primeras 100 reseñas** (id 1 a 100), sin hablar con Mark ni ver su archivo.
   - Entrega: `analisis/clasificacion/nessim.csv`
 - [ ] **N3. Clasificar** de la 326 a la 551, de la 602 a la 651 y de la 1029 a la 1105. _Cuando Jaime apruebe M3._
