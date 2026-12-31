@@ -11,8 +11,6 @@ Un estudio de marketing completo: una pregunta, datos, análisis y una recomenda
 | **Formato** | 4 a 6 páginas, APA 7, doble espacio, Times New Roman 12, portada y referencias | Reporte escrito, slides y presentación |
 | **Cuándo** | Ya se entregó | Presentación el lunes 4 de enero, 6:30 PM (Nueva York), por Zoom |
 
-**Ojo con la fecha:** en el feedback del plan el profesor escribió 4 de febrero, pero el anuncio y las clases dicen 4 de enero. Hasta que Jaime lo confirme, vale el 4 de enero.
-
 ### El plan tenía que incluir
 
 1. **Problema:** contexto, por qué importa, qué decisión ayuda a tomar

@@ -44,5 +44,4 @@ Solo Jaime cambia este archivo. Los AIs lo leen y lo respetan.
 
 ## Por decidir
 
-- [ ] Confirmar con el profesor la fecha de la presentación (ver `BRIEF.md`)
 - [ ] Qué hacer si H4 no encuentra data de otra app

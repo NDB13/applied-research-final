@@ -88,7 +88,6 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [x] Entregar el plan (Homework 12)
 - [x] Pasar el feedback del profesor al repo
 - [x] Contestar las 4 decisiones que pidió Mark en M3 (están en `DECISIONES.md`)
-- [ ] Confirmar la fecha de la presentación con el profesor
 - [ ] Aprobar cada pull request
 - [ ] Revisión final del reporte y los slides
 
