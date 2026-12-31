@@ -26,7 +26,7 @@ Un estudio de marketing completo: una pregunta, datos, análisis y una recomenda
 
 El feedback del plan está en [reporte/feedback-profesor.md](reporte/feedback-profesor.md) y hay que aplicarlo aquí.
 
-- **Reporte:** el profesor dijo que ahí está la profundidad. El syllabus pide 8 a 12 páginas en APA. No confirmó el largo ni la fecha exacta en clase.
+- **Reporte:** el profesor dijo que ahí está la profundidad. El syllabus pide 8 a 12 páginas en APA. No confirmó el largo. El anuncio pone la entrega el mismo día de la presentación, así que el reporte tiene que estar listo para entonces.
 - **Presentación:** 20 minutos y 5 de preguntas. Presentan los 4.
 - **Análisis y gráficos** que respalden lo que decimos.
 
