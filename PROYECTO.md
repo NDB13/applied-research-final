@@ -31,7 +31,7 @@ Al equipo de producto de OpenAI, que tiene que decidir si deja los anuncios en u
 ## Cómo lo hacemos
 
 1. Bajar las reseñas y limpiar la data. **Listo.**
-2. Clasificar 1,105 reseñas sin ver la fecha ni las estrellas. 805 se leen a mano, y un AI clasifica todas para comparar.
+2. Clasificar 1,105 reseñas sin ver la fecha ni las estrellas. 2 AIs distintos las clasifican por separado, y Mark y Nessim leen 150 a mano para comprobarlos.
 3. Comparar antes y después con chi-square.
 4. Repetirlo con y sin las reseñas repetidas, y comparar con otra app de AI si encontramos la data.
 5. Escribir el reporte y armar la presentación.

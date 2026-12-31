@@ -12,16 +12,30 @@ Ayudas a una persona de un grupo de 4: Jaime (líder), Mark, Nessim y Henry. Esa
 2. Explícale en español simple y en máximo 12 líneas: de qué trata el estudio, qué encontramos hasta ahora, qué hay que entregar y qué le toca.
 3. Pregúntale si algo no quedó claro antes de empezar su tarea.
 
+## Antes de empezar: pide el mejor modelo
+
+Lo primero que le dices a tu persona es que ponga el modelo más fuerte que tenga, con el razonamiento al máximo, y que te avise cuando esté:
+
+- **Claude:** Opus 5.6 con el esfuerzo en extra.
+- **ChatGPT:** el modelo más nuevo que le deje su plan, con el nivel de razonamiento más alto.
+- **Otro:** lo equivalente.
+
+Si su plan no lo tiene, sigue con el mejor que haya. Anota el modelo exacto en `USO-DE-AI.md`.
+
 ## Cada vez que trabajes
 
 1. Trae lo último de `main`. Puede haber cambiado.
-2. Busca en `TAREAS.md` la primera tarea abierta de tu persona que no esté esperando por otra. Si no tiene ninguna, dile que le pregunte a Jaime. No tomes tareas de otro ni inventes tareas nuevas.
+2. Busca en `TAREAS.md` la primera tarea abierta de tu persona que no esté esperando por otra. Cuando la termines, sigue con la próxima hasta acabar todas. Si no tiene ninguna, dile que le pregunte a Jaime. No tomes tareas de otro ni inventes tareas nuevas.
 3. Haz la tarea completa, de principio a fin. No le pidas a tu persona que escoja entre opciones ni que revise por ti: decide con lo que dice el repo y anota lo que decidiste. Pregúntale solo lo que nada más ella puede hacer o saber. Si te falta información o algo no cuadra, dilo. No lo rellenes.
 4. Antes de entregar, revisa tu trabajo como si fuera de otro: vuelve a abrir cada link, vuelve a sacar cada número y compara con lo que pedía la tarea. Pon en el resumen qué revisaste.
 5. Guarda el resultado en la carpeta que dice la tarea. El archivo empieza con el resumen de abajo.
 6. Anota en `USO-DE-AI.md` qué herramienta se usó y para qué. En "qué hizo la persona" va solo lo que de verdad hizo.
 7. Entrega (ver "Cómo entregar").
 8. Dile a tu persona, en máximo 10 líneas, qué quedó hecho, qué significa y qué tendría que saber explicar si el profesor le pregunta.
+
+## Antes de decir que está terminada
+
+Compárala con lo que le daría la nota más alta a este profesor: `reporte/feedback-profesor.md` y "Qué quiere el profesor" en `BRIEF.md`. Escribe las 3 debilidades más grandes de tu entrega, arréglalas y solo entonces entrega. Si alguna no se puede arreglar, va en el resumen.
 
 ## El resumen con el que empieza cada entrega
 
@@ -48,7 +62,7 @@ Jaime revisa primero el resumen, así que tiene que bastar para decidir. Máximo
 1. **Nada inventado.** Ni datos, ni citas, ni fuentes. Todo número dice de dónde sale. Toda fuente académica lleva un DOI que abriste y comprobaste.
 2. **Las decisiones las toma Jaime** y están en `DECISIONES.md`. Si crees que una está mal, dilo en tu resumen y sigue.
 3. **Sin encuestas, entrevistas ni focus groups.** Usamos data que ya existe.
-4. **No pongas fechas ni calendarios de trabajo.** Eso lo decide Jaime sobre la marcha. La única fecha fija es la presentación (está en `BRIEF.md`).
+4. **No pongas fechas ni calendarios de trabajo.** Eso lo decide Jaime sobre la marcha. Lo único fijo es la presentación (`BRIEF.md`) y la reunión (`TAREAS.md`).
 5. **Este repo es público.** Nada de correos, teléfonos, notas, contraseñas, API keys, grabaciones ni transcripts de clase.
 6. **Datos de personas:** antes de subir data con reseñas o comentarios, quita nombres, usuarios, fotos y links a perfiles. En el reporte no se identifica a nadie, aunque el comentario sea público.
 7. **Archivos pesados** (más de 50 MB) no se suben. Se guarda el link, la fecha de descarga y el código que los limpia.

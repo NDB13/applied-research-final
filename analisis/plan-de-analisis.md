@@ -1,13 +1,13 @@
 # Plan de análisis
 
-Se decide antes de ver los resultados de la clasificación, para no acomodar las pruebas a lo que salga. Si el profesor pide cambios, Jaime los anota en `DECISIONES.md`.
+Se decide antes de ver los resultados de la clasificación, para no acomodar las pruebas a lo que salga. La forma de clasificar cambió después de las primeras 100, y el reporte lo dice. Si el profesor pide cambios, Jaime los anota en `DECISIONES.md`.
 
 ## Preparar
 
 1. Unir los CSV de `clasificacion/` con `data/clave.csv` por `id`.
-2. En las 100 que clasificaron 2 personas, resolver las diferencias entre los 2 y anotar cuántas fueron. Las reglas están en `research/esquema.md`.
-3. Comparar `ai_1.csv` con lo hecho a mano (kappa por código, aparte en las que hablan de anuncios, 1 a 551 y 952 a 1105, y en 552 a 651) y con `ai_2.csv`. Si en 552 a 651 `complaint` da menos de .70, las 300 que solo leyó el AI no se usan.
-4. H1 y H2 salen solo de lo leído a mano.
+2. Medir 3 kappas por código, con las respuestas originales: Claude contra ChatGPT en las 1,105, y cada AI contra las 150 leídas a mano.
+3. Armar `desacuerdos.csv` con las reseñas donde los AIs no coinciden, sin fecha ni estrellas. Una persona decide cada una (reglas en `research/esquema.md`).
+4. Código final: lo leído a mano. Si no se leyó, lo que pusieron los 2 AIs cuando coinciden.
 5. "Antes" es hasta el 8 de febrero de 2026. "Después", desde el 9.
 
 ## Pruebas
@@ -16,7 +16,7 @@ Se decide antes de ver los resultados de la clasificación, para no acomodar las
 |---|---|---|
 | **H1** | Quejas reales de anuncios (`complains`), sumando 1 a 551 y 952 a 1105, entre **todas** las reseñas de 1 y 2 estrellas: 27,251 antes y 11,172 después | Chi-square 2x2 |
 | **H2** | `praises_none` entre las que hablan de anuncios en ChatGPT (sin `something_else`) | Chi-square 2x2 |
-| **RQ1** | H1 con y sin las reseñas repetidas | Los 2 porcentajes, lado a lado |
+| **RQ1** | H1 con y sin las reseñas repetidas | Los 2 porcentajes, lado a lado. Con repetidas: las quejas de H1 más las 324, entre 14,318 |
 | **Los que pagan (exploratoria)** | Cuántas quejas dicen que pagan | Conteo. Si son menos de 20, solo se describe |
 | **De qué se quejan** | `complaint` en las 400 al azar, antes y después | Chi-square, uniendo categorías con pocos casos |
 
@@ -28,6 +28,8 @@ Con cada prueba van los conteos, el porcentaje, p y phi. Con tanta data casi tod
 
 ## Revisar que aguante
 
+- H1 y H2 con los códigos de cada AI por separado. Si la conclusión cambia, se dice.
+- Si `ads` da menos de .70 contra lo leído a mano, no se usan los códigos de los AIs para H1 y H2 y se avisa a Jaime.
 - Sin las reseñas del 28 de febrero al 18 de marzo.
 - Con "antes" hasta el 15 de enero, porque el 16 se avisó que venían los anuncios.
 - Buscar en las 400 al azar si alguna habla de anuncios sin usar nuestras palabras clave.

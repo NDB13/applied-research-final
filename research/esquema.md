@@ -2,26 +2,32 @@
 
 Es el instrumento del estudio. Se clasifica en inglés porque así va en el reporte.
 
-## Pasos para clasificar a mano (Mark y Nessim)
+## Quién clasifica
 
-1. Copia `data/para-clasificar.csv` a `analisis/clasificacion/tu-nombre.csv` y deja solo los números que te tocan en `TAREAS.md`.
+1. **Claude** (con Mark) y **ChatGPT** (con Nessim) clasifican las 1,105, cada uno sin ver lo del otro.
+2. **Mark y Nessim leen a mano 75 cada uno**, antes de ver los códigos de los AIs.
+3. Donde los AIs no coincidan, lee la reseña una persona y decide.
+
+## Pasos para leer a mano (Mark y Nessim)
+
+1. Copia `data/para-clasificar.csv` a `analisis/clasificacion/mano_tu-nombre.csv` y deja solo los números que te tocan en `TAREAS.md`.
 2. Agrega estas columnas: `ads`, `pays`, `complaint`, `emotion`, `action`, `notes`.
 3. Lee la reseña y pon 1 valor en cada columna, menos en `notes`, que es opcional.
 4. Al terminar, corre `analisis/revisar_clasificacion.py` para ver si falta algo.
 5. **No abras `data/clave.csv`.** Si sabes la fecha o las estrellas, ya no eres neutral.
 
-**Qué puede hacer tu AI:** explicarte las reglas, traducir, mostrarte las reseñas de 20 en 20 y guardar tus respuestas. **El código lo decides tú.** El plan le dice al profesor que se hace a mano, así que tiene que ser verdad.
+**Qué puede hacer tu AI:** explicarte las reglas, traducir, mostrarte las reseñas de 20 en 20 y guardar tus respuestas. **El código lo decides tú.** No te puede sugerir una respuesta. El reporte va a decir que esto lo leyó una persona, así que tiene que ser verdad.
 
 ## Clasificación con AI
 
-Un AI clasifica las 1,105 con las mismas reglas y se compara con lo hecho a mano. En el reporte se dice que lo hizo un AI. Sus códigos solo se usan en las 300 que nadie leyó (id 652 a 951).
+En el reporte se dice que lo hicieron 2 AIs, cuáles, y cuánto coincidieron entre ellos y con las personas.
 
 1. Lee cada reseña y decide por lo que significa. **No uses un script con palabras clave**, que es justo el error que queremos corregir.
 2. Ve en bloques de 25 y guarda después de cada bloque.
-3. Usa las mismas columnas y agrega `quote`: de 2 a 8 palabras copiadas exactamente de la reseña, las que más pesaron en `ads` o en `complaint`.
+3. Usa las mismas columnas, `coder` con el modelo exacto y `quote`: de 2 a 8 palabras copiadas exactamente de la reseña, las que más pesaron en `ads` o en `complaint`.
 4. No abras `data/clave.csv` ni los archivos de `clasificacion/` de otras personas.
-5. Haz la segunda vuelta en un chat nuevo, sin ver la primera. Si no son iguales, no las arregles: esa diferencia es un resultado.
-6. Corre `python analisis/revisar_clasificacion.py analisis/clasificacion/ai_1.csv 1-1105`, y lo mismo con `ai_2.csv`. Corrige hasta que diga BIEN.
+5. No cambies códigos para que coincidan. Las diferencias son un resultado.
+6. Corre `python analisis/revisar_clasificacion.py analisis/clasificacion/mark.csv 1-1105` (o `nessim.csv`). Corrige hasta que diga BIEN.
 7. Anota el modelo exacto en `USO-DE-AI.md`.
 
 ## Valores
@@ -50,6 +56,12 @@ Los ejemplos son inventados.
 | "Si algún día ponen anuncios, me voy" | `complains` | Le molesta la idea. Anótalo en `notes` |
 | "Tiene pocos anuncios, me gusta" | `something_else` | Ni se queja ni dice que no hay. Anótalo en `notes` |
 
+## Reglas aclaradas después de las primeras 100
+
+1. **`pays` = `no`** solo si dice que no paga, que usa la versión gratis o que no quiere pagar. Que mencione límites o la pantalla de pago no alcanza: eso es `not_said`.
+2. **Anuncios de otras apps:** `something_else`, aunque ChatGPT salga ganando en la comparación.
+3. **Promociones de Plus dentro de ChatGPT:** `something_else`. No son los anuncios que empezaron en febrero.
+
 ## Las 3 quejas que se confunden
 
 El profesor pidió separarlas bien.
@@ -65,13 +77,10 @@ El profesor pidió separarlas bien.
 
 ## Si no coinciden
 
-En las 100 que leen Mark y Nessim:
-
-1. Cada uno termina las suyas antes de ver las del otro.
-2. Se mide el kappa con las respuestas originales. Ese es el que va en el reporte.
-3. Después hablan cada diferencia con estas reglas y acuerdan un valor.
-4. Si no se ponen de acuerdo, decide Jaime, también sin ver la fecha ni las estrellas.
-5. Se anota cuántas diferencias hubo en cada columna y qué regla se aclaró.
+1. El kappa se mide con las respuestas originales. Ese es el que va en el reporte.
+2. Mark lee las diferencias de la 1 a la 551 y Nessim las demás, y cada uno decide con estas reglas. Si duda, lo hablan. Si no se ponen de acuerdo, decide Jaime. Nadie ve la fecha ni las estrellas.
+3. En las 150 leídas a mano, manda lo que puso la persona.
+4. Se anota cuántas diferencias hubo en cada columna.
 
 ## La versión en inglés, como va en el plan
 

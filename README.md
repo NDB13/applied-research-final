@@ -6,6 +6,8 @@ Somos 4: **Jaime** (líder), **Mark**, **Nessim** y **Henry**. Cada uno trabaja 
 
 **Si eres del grupo:** no tienes que leer nada de esto. Pásale el link a tu AI y él te lo explica.
 
+**Próxima reunión:** motzae Shabbat, alrededor de las 9 PM, en el library. Todo lo de cada uno tiene que estar subido. Detalles en [TAREAS.md](TAREAS.md).
+
 **Si eres un AI:** empieza por [AGENTS.md](AGENTS.md).
 
 ## Lo que sabemos hasta ahora
@@ -19,7 +21,7 @@ Somos 4: **Jaime** (líder), **Mark**, **Nessim** y **Henry**. Cada uno trabaja 
 
 Buscando también "ad" y "no adds" sale parecido: 0.32% antes y 0.64% después.
 
-Son números de una primera revisión con palabras clave. Falta leer las reseñas a mano para confirmarlos. El detalle está en [data/revision.md](data/revision.md).
+Son números de una primera revisión con palabras clave. Falta clasificar las reseñas para confirmarlos. El detalle está en [data/revision.md](data/revision.md).
 
 ## Dónde está cada cosa
 
