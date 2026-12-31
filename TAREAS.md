@@ -13,9 +13,9 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 - [x] **M1. Volver a correr el código.** (Mark: los números dan igual, también con la búsqueda ampliada. Está en `analisis/verificacion.md`) Sigue `data/README.md`, corre `analisis/piloto.py` y confirma que te da los mismos números de `data/revision.md`. Busca errores en el código, sobre todo en cómo se detectan las reseñas repetidas.
   - Mark ya lo corrió y los números le dieron igual. Falta subir el archivo.
   - Entrega: `analisis/verificacion.md`, con qué coincidió, qué no y qué cambiarías.
-- [ ] **M2. Clasificar las primeras 100 reseñas** (id 1 a 100) con [research/esquema.md](research/esquema.md), sin hablar con Nessim ni ver su archivo.
+- [x] **M2. Clasificar las primeras 100 reseñas** (Mark: leyó a mano la 1 y Claude clasificó las otras 99. Está en `analisis/clasificacion/mark.csv`, y la columna `coder` dice quién hizo cada una) (id 1 a 100) con [research/esquema.md](research/esquema.md), sin hablar con Nessim ni ver su archivo.
   - Entrega: `analisis/clasificacion/mark.csv`
-- [ ] **M3. Medir cuánto coinciden Mark y Nessim** en esas 100, con Cohen's kappa para cada código. Si alguno da menos de .70, digan qué definición hay que arreglar. _Necesita M2 y N2._
+- [x] **M3. Medir cuánto coinciden Mark y Nessim** (Mark: 4 códigos pasan de .70 y `pays` da .66. Está en `analisis/kappa.md`, con 4 decisiones para Jaime) en esas 100, con Cohen's kappa para cada código. Si alguno da menos de .70, digan qué definición hay que arreglar. _Necesita M2 y N2._
   - Entrega: `analisis/kappa.md` y el código.
 - [ ] **M4. Clasificar** de la 101 a la 325, de la 552 a la 601 y de la 952 a la 1028. _Cuando Jaime apruebe M3._
   - Entrega: se agregan a `analisis/clasificacion/mark.csv`
