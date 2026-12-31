@@ -10,7 +10,7 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 ## Mark: data y análisis
 
-- [ ] **M1. Volver a correr el código.** Sigue `data/README.md`, corre `analisis/piloto.py` y confirma que te da los mismos números de `data/revision.md`. Busca errores en el código, sobre todo en cómo se detectan las reseñas repetidas.
+- [x] **M1. Volver a correr el código.** (Mark: los números dan igual, también con la búsqueda ampliada. Está en `analisis/verificacion.md`) Sigue `data/README.md`, corre `analisis/piloto.py` y confirma que te da los mismos números de `data/revision.md`. Busca errores en el código, sobre todo en cómo se detectan las reseñas repetidas.
   - Mark ya lo corrió y los números le dieron igual. Falta subir el archivo.
   - Entrega: `analisis/verificacion.md`, con qué coincidió, qué no y qué cambiarías.
 - [ ] **M2. Clasificar las primeras 100 reseñas** (id 1 a 100) con [research/esquema.md](research/esquema.md), sin hablar con Nessim ni ver su archivo.
@@ -27,9 +27,9 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 ## Nessim: fuentes y reporte
 
-- [ ] **N1. Leer completos los artículos** de [research/fuentes.md](research/fuentes.md). Hasta ahora solo se usó el resumen de cada uno. Confirma que lo que decimos es cierto y busca 2 o 3 más, revisados por expertos, sobre anuncios en apps o en AI.
-  - Entrega: `research/fuentes.md` actualizado, con la página de donde sale cada dato.
-- [ ] **N2. Clasificar las primeras 100 reseñas** (id 1 a 100), sin hablar con Mark ni ver su archivo.
+- [x] **N1. Leer completos los artículos** de [research/fuentes.md](research/fuentes.md). Hasta ahora solo se usó el resumen de cada uno. Confirma que lo que decimos es cierto y busca 2 o 3 más, revisados por expertos, sobre anuncios en apps o en AI.
+  - Entrega: `research/fuentes.md` actualizado, con la página de donde sale cada dato. (Nessim: seis textos completos comprobados y dos estudios adicionales; localizadores y limitaciones documentados.)
+- [x] **N2. Clasificar las primeras 100 reseñas** (id 1 a 100), sin hablar con Mark ni ver su archivo. (Nessim: 100 reseñas codificadas de forma independiente con AI en `analisis/clasificacion/nessim.csv`, pendientes de aprobación metodológica de Jaime.)
   - Entrega: `analisis/clasificacion/nessim.csv`
 - [ ] **N3. Clasificar** de la 326 a la 551, de la 602 a la 651 y de la 1029 a la 1105. _Cuando Jaime apruebe M3._
   - Entrega: se agregan a `analisis/clasificacion/nessim.csv`
