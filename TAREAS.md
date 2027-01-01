@@ -66,7 +66,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [ ] **H1. Buscar qué pasó en agosto de 2026.** Hay miles de reseñas de 1 estrella con frases repetidas entre el 3 y el 21 de agosto. ¿Alguna noticia, foro o publicación lo explica? Busca al menos 15 veces con palabras distintas. Si no aparece nada, eso también es un resultado: anota qué buscaste.
   - Entrega: `research/agosto.md`. Tabla con: qué dice, link, frase exacta de la página (menos de 15 palabras) y si explica las reseñas o no.
   - Terminada cuando: cada link se abrió 2 veces, la segunda solo para comprobar que la página dice eso.
-- [ ] **H2. Línea de tiempo de ChatGPT** entre enero de 2025 y diciembre de 2026: anuncios, precios, versiones nuevas, caídas y polémicas. Sirve para saber qué más pudo mover las reseñas.
+- [x] **H2. Línea de tiempo de ChatGPT** entre enero de 2025 y diciembre de 2026: anuncios, precios, versiones nuevas, caídas y polémicas. Sirve para saber qué más pudo mover las reseñas. (Henry: 30 eventos y 24 meses de valoraciones. Ver `research/linea-de-tiempo.md`.)
   - Entrega: `research/linea-de-tiempo.md`. Entre 20 y 30 eventos, cada uno con fecha, link y frase exacta. Al final, los meses de `analisis/por-mes.csv` donde cambiaron las estrellas y qué eventos coinciden. Coincidir no es causar.
   - Terminada cuando: cada fecha se comprobó en la página original.
 - [ ] **H3. Cómo le fue a otras empresas que pusieron anuncios.** Entre 4 y 6 casos, como Netflix, Spotify, YouTube u otro chatbot de AI: qué hicieron, si los que pagan también los ven y qué pasó después. Sirve para que la recomendación a OpenAI tenga con qué compararse.
