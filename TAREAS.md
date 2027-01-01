@@ -38,7 +38,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `analisis/kappa.md` y el código.
 - [x] **M4. Clasificar con Claude** (Mark: las 1,105 están en `analisis/clasificacion/mark.csv` y el resumen en `m4-resumen.md`) de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). No mires `nessim.csv`.
   - Entrega: se agregan a `analisis/clasificacion/mark.csv`, con el modelo en la columna `coder`
-- [ ] **M5. Análisis final** según [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). Incluye el kappa entre los 2 AIs, el desempate con un tercer AI y las 324 repetidas de RQ1. _Necesita M4 y N3._
+- [x] **M5. Análisis final** (Mark: H1 y H2 se cumplen y las repetidas cambian la conclusión. Está en `analisis/resultados.md`) según [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). Incluye el kappa entre los 2 AIs, el desempate con un tercer AI y las 324 repetidas de RQ1. _Necesita M4 y N3._
   - Entrega: código, `analisis/desacuerdos.csv` (lo que decidió el tercer AI), `analisis/resultados.md` y los gráficos en `analisis/graficos/`
 
 - [ ] **M6. Comparar con otra app**, según la parte de otra app de [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). _Necesita H4, y solo si encontró data que sirva._
