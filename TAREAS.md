@@ -79,7 +79,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [x] **H7. Slides**, solo con números que estén en `analisis/`, y siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con la estructura, los títulos, el problema, el método y agosto, que salen de `data/revision.md`. Los resultados se ponen cuando esté M5. (Henry: 10 diapositivas y 4 de apéndice con notas. Usa el PR 11. Ver `slides/presentacion.pptx`.)
   - Entrega: `slides/presentacion.pptx`, máximo 10 slides más el apéndice, con notas de lo que se dice en cada uno.
   - Terminada cuando: cada número tiene su fuente en las notas y se revisó cada slide como imagen para ver que nada se monte ni se corte.
-- [ ] **H8. Material para practicar.** 20 preguntas difíciles que haría el profesor con su respuesta corta, empezando por las de [PROYECTO.md](PROYECTO.md), y 1 hoja por persona con lo que le toca explicar. _Necesita M5._
+- [x] **H8. Material para practicar.** 20 preguntas difíciles que haría el profesor con su respuesta corta, empezando por las de [PROYECTO.md](PROYECTO.md), y 1 hoja por persona con lo que le toca explicar. _Necesita M5._ (Henry: 20 preguntas y 4 hojas con reparto provisional. Ver `slides/preguntas.md`, `slides/hojas.md`.)
   - Entrega: `slides/preguntas.md` y `slides/hojas.md`
 
 ## Jaime: dirección y revisión
