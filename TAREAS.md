@@ -36,7 +36,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `analisis/clasificacion/mark.csv`
 - [x] **M3. Medir cuánto coinciden Mark y Nessim** (Mark: 4 códigos pasan de .70 y `pays` da .66. Está en `analisis/kappa.md`, con 4 decisiones para Jaime) en esas 100, con Cohen's kappa para cada código. Si alguno da menos de .70, digan qué definición hay que arreglar. _Necesita M2 y N2._
   - Entrega: `analisis/kappa.md` y el código.
-- [ ] **M4. Clasificar con Claude** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). No mires `nessim.csv`.
+- [x] **M4. Clasificar con Claude** (Mark: las 1,105 están en `analisis/clasificacion/mark.csv` y el resumen en `m4-resumen.md`) de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). No mires `nessim.csv`.
   - Entrega: se agregan a `analisis/clasificacion/mark.csv`, con el modelo en la columna `coder`
 - [ ] **M5. Análisis final** según [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). Incluye el kappa entre los 2 AIs, el desempate con un tercer AI y las 324 repetidas de RQ1. _Necesita M4 y N3._
   - Entrega: código, `analisis/desacuerdos.csv` (lo que decidió el tercer AI), `analisis/resultados.md` y los gráficos en `analisis/graficos/`
