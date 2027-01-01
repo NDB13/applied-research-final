@@ -54,9 +54,9 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `analisis/clasificacion/nessim.csv`
 - [ ] **N5. (Va primero) Leer a mano 75 reseñas**: de la 151 a la 200 y de la 577 a la 601. Sin ver lo que puso ningún AI. Es lo que nos deja decir que una persona comprobó al AI.
   - Entrega: `analisis/clasificacion/mano_nessim.csv`
-- [ ] **N3. Clasificar con ChatGPT** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). _Después de N5._
+- [x] **N3. Clasificar con ChatGPT** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). _Después de N5._
   - Entrega: se agregan a `analisis/clasificacion/nessim.csv`, con el modelo en una columna `coder`
-  - Nessim: CSV de 1.105 reseñas y resumen de N3 en `analisis/clasificacion/n3-resumen.md`; comprobación equivalente del contenido sin errores. Pendientes: ejecutar el validador oficial y revisión de Jaime de N5.
+  - Nessim: CSV de 1.105 reseñas y resumen de N3 en `analisis/clasificacion/n3-resumen.md`; validador oficial: `BIEN: 1105 resenas`. N5 queda separado, pendiente de revisión de Jaime.
 - [ ] **N4. Borrador del reporte final** en inglés, siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con introducción, fuentes, método, muestra, ética y límites. Resultados y recomendaciones, cuando esté M5.
   - Entrega: `reporte/reporte-borrador.md`, de 8 a 12 páginas, con un hueco `[M5]` donde falte un número. Nunca un número inventado.
   - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué.
