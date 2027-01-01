@@ -25,16 +25,8 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 
 - [ ] **T0. Entender el proyecto.** Tu AI te explica [PROYECTO.md](PROYECTO.md). Si algo no te cuadra, se lo dices a Jaime por WhatsApp. No hace falta subir nada.
 
-- [ ] **T1. Revisar las clases.** El proyecto tiene que mostrar lo que aprendimos en el semestre. Jaime les manda un ZIP con todas las clases transcritas. Tu AI lee completas las que te tocan, las compara con [research/metodos-de-clase.md](research/metodos-de-clase.md) y con lo que ya está hecho, y dice qué falta.
-
-  | Quién | Clases del ZIP |
-  |---|---|
-  | **Nessim** | 09-03 a 10-20 y láminas de las semanas 1 a 7: problema, ética, sesgos, cualitativo |
-  | **Mark** | 10-27 a 12-3 y láminas de las semanas 8 a 10: muestreo, medición, estadística, chi-square, sentimiento |
-  | **Henry** | 11-19 y 12-15 a 12-22: visualización, redes sociales, ética de AI, cómo presentar |
-
-  - Entrega: `research/clase-tu-nombre.md`. Máximo 15 filas, de la más importante a la menos: qué enseñó, cómo se aplica a nuestro estudio, si ya está y en qué slide o sección debería verse. Con tus palabras, sin copiar la transcripción ni nombrar estudiantes.
-  - Después aplica lo tuyo en tu propia entrega: Nessim en el reporte, Mark en el análisis, Henry en los slides.
+- [ ] **T1. Usar las clases.** El proyecto tiene que mostrar lo que aprendimos en el semestre. Jaime les manda un ZIP con todas las clases. Tu AI lee las que te tocan según la tabla de [research/metodos-de-clase.md](research/metodos-de-clase.md) y mejora tu propia entrega con eso: Nessim el reporte, Mark el análisis, Henry los slides. **La dirección del proyecto ya está decidida ahí y no cambia.**
+  - Entrega: no es un archivo aparte. En el pull request de tu entrega, pon de 3 a 6 líneas: qué tomaste de qué clase y dónde quedó.
 
 ## Mark: data y análisis
 
@@ -106,7 +98,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - **Di los límites:** unas 7 semanas de "después" en la base principal, y usuarios distintos en cada app. Ayuda a comparar, no prueba la causa.
   - Entrega: `analisis/otra-app.md`, `analisis/otra-app.py`, 1 gráfico en `analisis/graficos/` y `data/comparacion.md` corregido.
   - Terminada cuando: hay un número para Claude y otro para ChatGPT en las mismas fechas. Si algo de esta base falla, resuélvelo con otra y explica por qué.
-- [ ] **H10. Versión final de los slides**, hechos de nuevo desde cero con [slides/guia.md](slides/guia.md). Los números ya están bien. Cambian la historia, el diseño y las notas. _Empieza ya. Lo de Claude se pone cuando esté H9._
+- [ ] **H10. Versión final de los slides**, hechos de nuevo desde cero con [slides/guia.md](slides/guia.md). Los números ya están bien. Cambian la historia, el diseño y las notas. Tienes libertad en el diseño mientras cumpla la guía. _Empieza ya. Lo de Claude se pone cuando esté H9._
   - Entrega: `slides/presentacion.pptx`, y `preguntas.md` y `hojas.md` ajustados a los slides nuevos.
   - Terminada cuando: pasa la lista completa del final de `slides/guia.md`.
 

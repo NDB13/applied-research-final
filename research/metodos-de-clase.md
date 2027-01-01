@@ -68,10 +68,35 @@ El proyecto es el cierre del semestre. Tiene que mostrar que sabemos usar lo que
 | El método, al apéndice | Fórmulas, tablas y pruebas extra | S |
 | Un resultado en contra también es un hallazgo | El aumento es real pero muy pequeño, y lo decimos así | R S |
 
-## Las clases completas
+## Cómo usar las clases
 
-Las grabaciones transcritas y las láminas **no están en este repo porque es público** y ahí hablan el profesor y otros estudiantes. Jaime se las manda al grupo aparte, en un ZIP.
+**La dirección ya está decidida.** Las tablas de arriba dicen qué métodos usamos y dónde. Los 3 AIs leen las clases para aplicar eso mejor, no para proponer otro camino. Así nadie llega a una conclusión distinta.
 
-- Súbele el ZIP a tu AI. No lo pongas en GitHub.
-- En lo que se entrega, la clase se menciona sin fecha, y solo con cosas que de verdad estén en la transcripción.
-- No se ponen frases de otros estudiantes.
+- **Sí:** usar el ejemplo, el orden o el criterio que dio el profesor para mejorar lo que ya toca hacer.
+- **No:** cambiar hipótesis, métodos, números, recomendaciones ni la historia.
+- **Si una clase contradice algo del repo,** no lo cambies. Ponlo en 1 línea en tu pull request y Jaime decide.
+
+### Dónde está cada cosa
+
+Son 2 grupos de archivos: `Clase mes-día` (transcripción) y `Laminas Week N` (lo que proyectó). Empieza por la lámina, que es corta y ordenada, y usa la transcripción para los ejemplos.
+
+| Tema | Archivos | Para qué nos sirve | Quién lo aplica |
+|---|---|---|---|
+| Problema, decisión e hipótesis | Clase 09-03, 09-08 · Laminas Week 1, 2 | Introducción y problema | Nessim |
+| Ética, sesgos y datos secundarios | Clase 09-08, 09-15 · Laminas Week 2, 3 | Evaluar la data, ética y límites | Nessim |
+| Cualitativo, codificar y mixtos | Clase 10-6, 10-13, 10-15, 10-20 · Laminas Week 4, 6, 7 | Explicar el método y los códigos | Nessim |
+| Muestreo y error | Clase 10-27, 10-29 · Laminas Week 8, 9 | Justificar las 1,105 | Mark |
+| Confiabilidad y validez | Clase 11-3, 11-5 · Laminas Week 10 | Explicar el kappa y sus límites | Mark |
+| Descriptiva, valores raros y gráficos | Clase 11-17, 11-19 | Agosto, y cómo se hace un buen gráfico | Mark y Henry |
+| Correlación, control y causa | Clase 11-24 | Comparación con Claude y experimento | Mark y Henry |
+| Chi-square y sentimiento | Clase 12-1, 12-3 | H1, H2 y emociones | Mark |
+| AI y datos sintéticos | Clase 12-15 | Cómo declaramos el uso de AI | Nessim |
+| Redes sociales y netnography | Clase 12-17 | Qué puede y qué no puede decir una reseña | Nessim y Henry |
+| Cómo presentar, y qué espera del proyecto | Clase 12-22 · Clase 11-10 (repaso del midterm) | Historia, slides y preguntas | Henry, y los 4 para practicar |
+
+### Cómo se cita
+
+- Solo cosas que de verdad estén en la transcripción, sin fecha de la clase y sin nombrar a otros estudiantes.
+- En el pull request, di de qué archivo y minuto sale, para que Jaime lo confirme.
+
+Las clases vienen en el ZIP que manda Jaime. Súbelo a tu AI.
