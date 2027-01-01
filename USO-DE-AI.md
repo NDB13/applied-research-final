@@ -4,6 +4,7 @@ Cada entrega anota aquí qué se usó. De esta tabla sale la AI Use Disclosure d
 
 | Persona | Tarea | Herramienta | Qué hizo el AI | Qué hizo la persona |
 |---|---|---|---|---|
+| Henry | H1, reseñas repetidas de agosto | Codex de OpenAI, familia GPT-6, versión exacta sin confirmar | Hizo 27 búsquedas, comprobó las citas dos veces, reprodujo los conteos de agosto con la versión 814 y redactó la investigación. | Solicitó investigar H1 siguiendo las instrucciones del grupo. |
 | Jaime | Montar el repo y buscar temas | Claude | Escribió los archivos y revisó las fuentes de datos | Dio las instrucciones y tomó las decisiones |
 | Jaime | Primera revisión de la data, fuentes y borrador del plan | Claude | Escribió el código, sacó los números, buscó las fuentes (solo leyó los resúmenes) y redactó el borrador | Escogió el tema, dio la dirección y las reglas |
 | Mark | Revisar el plan y volver a correr los números (M1) | Claude | Repitió los conteos, encontró las palabras que faltaban, propuso 4 cambios al plan, comprobó el código ampliado y escribió `verificacion.md` y `verificacion.py` | Leyó los cambios y se los pasó a Jaime |
