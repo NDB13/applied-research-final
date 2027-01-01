@@ -72,7 +72,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [ ] **H3. Cómo le fue a otras empresas que pusieron anuncios.** Entre 4 y 6 casos, como Netflix, Spotify, YouTube u otro chatbot de AI: qué hicieron, si los que pagan también los ven y qué pasó después. Sirve para que la recomendación a OpenAI tenga con qué compararse.
   - Entrega: `research/otras-empresas.md`. Tabla con: empresa, qué hizo, qué pasó, link y frase exacta (menos de 15 palabras). Al final, 3 lecciones para OpenAI y de qué caso sale cada una.
   - Terminada cuando: cada dato se comprobó en la página original y ninguno viene solo de un blog de marketing.
-- [ ] **H5. Repetir el análisis desde cero.** Escribe tu propio código a partir de `clasificacion/`, `data/clave.csv` y `analisis/plan-de-analisis.md`, sin mirar el de Mark. Después compara. _Necesita M5._
+- [x] **H5. Repetir el análisis desde cero.** Escribe tu propio código a partir de `clasificacion/`, `data/clave.csv` y `analisis/plan-de-analisis.md`, sin mirar el de Mark. Después compara. _Necesita M5._ (Henry: resultados reproducidos con los datos del PR 11. Ver `analisis/repeticion.md`, `analisis/repeticion.py`.)
   - Entrega: `analisis/repeticion.py` y `analisis/repeticion.md`, con cada número lado a lado y si coincide.
 - [ ] **H6. Revisar el reporte.** Cada número contra `analisis/resultados.md`, cada cita contra `research/fuentes.md`, y el formato APA 7. No cambies el texto. _Necesita N4._
   - Entrega: `reporte/revision.md`. Lista de errores con la frase exacta, qué está mal y cómo quedaría.
