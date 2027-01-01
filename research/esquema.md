@@ -5,22 +5,11 @@ Es el instrumento del estudio. Se clasifica en inglés porque así va en el repo
 ## Quién clasifica
 
 1. **Claude** (con Mark) y **ChatGPT** (con Nessim) clasifican las 1,105, cada uno sin ver lo del otro.
-2. **Mark y Nessim leen a mano 75 cada uno**, antes de ver los códigos de los AIs.
-3. Donde los AIs no coincidan, lee la reseña una persona y decide.
-
-## Pasos para leer a mano (Mark y Nessim)
-
-1. Copia `data/para-clasificar.csv` a `analisis/clasificacion/mano_tu-nombre.csv` y deja solo los números que te tocan en `TAREAS.md`.
-2. Agrega estas columnas: `ads`, `pays`, `complaint`, `emotion`, `action`, `notes`.
-3. Lee la reseña y pon 1 valor en cada columna, menos en `notes`, que es opcional.
-4. Al terminar, corre `analisis/revisar_clasificacion.py` para ver si falta algo.
-5. **No abras `data/clave.csv`.** Si sabes la fecha o las estrellas, ya no eres neutral.
-
-**Qué puede hacer tu AI:** explicarte las reglas, traducir, mostrarte las reseñas de 20 en 20 y guardar tus respuestas. **El código lo decides tú.** No te puede sugerir una respuesta. El reporte va a decir que esto lo leyó una persona, así que tiene que ser verdad.
+2. Donde no coincidan, decide un **tercer AI**.
 
 ## Clasificación con AI
 
-En el reporte se dice que lo hicieron 2 AIs, cuáles, y cuánto coincidieron entre ellos y con las personas.
+En el reporte se dice que lo hicieron 2 AIs, cuáles, cuánto coincidieron entre ellos y que ninguna persona los comprobó.
 
 1. Lee cada reseña y decide por lo que significa. **No uses un script con palabras clave**, que es justo el error que queremos corregir.
 2. Ve en bloques de 25 y guarda después de cada bloque.
@@ -78,8 +67,8 @@ El profesor pidió separarlas bien.
 ## Si no coinciden
 
 1. El kappa se mide con las respuestas originales. Ese es el que va en el reporte.
-2. Mark lee las diferencias de la 1 a la 551 y Nessim las demás, y cada uno decide con estas reglas. Si duda, lo hablan. Si no se ponen de acuerdo, decide Jaime. Nadie ve la fecha ni las estrellas.
-3. En las 150 leídas a mano, manda lo que puso la persona.
+2. Un tercer AI clasifica solo esas reseñas con estas reglas, en un chat nuevo y sin ver lo que pusieron los otros 2, la fecha ni las estrellas. Lo mejor es uno de otra empresa, como Gemini. Si no hay, Claude con otro modelo.
+3. Gana lo que digan 2 de 3. Si los 3 ponen algo distinto, va `cant_tell`.
 4. Se anota cuántas diferencias hubo en cada columna.
 
 ## La versión en inglés, como va en el plan

@@ -17,7 +17,7 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 | Primero, todo a la vez | Después | Al final |
 |---|---|---|
-| M7, N5 y luego M4, N3 | M5, M6 | N4 completo |
+| M4, N3 | M5, M6 | N4 completo |
 | H4, H1, H2, H3 | | H5, H6, H8 |
 | N4 y H7: las partes que no necesitan resultados | | H7 completo |
 
@@ -36,12 +36,10 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `analisis/clasificacion/mark.csv`
 - [x] **M3. Medir cuánto coinciden Mark y Nessim** (Mark: 4 códigos pasan de .70 y `pays` da .66. Está en `analisis/kappa.md`, con 4 decisiones para Jaime) en esas 100, con Cohen's kappa para cada código. Si alguno da menos de .70, digan qué definición hay que arreglar. _Necesita M2 y N2._
   - Entrega: `analisis/kappa.md` y el código.
-- [ ] **M7. (Va primero) Leer a mano 75 reseñas**: de la 101 a la 150 y de la 552 a la 576. Sin ver lo que puso ningún AI. Es lo que nos deja decir que una persona comprobó al AI.
-  - Entrega: `analisis/clasificacion/mano_mark.csv`
-- [ ] **M4. Clasificar con Claude** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). _Después de M7._
+- [ ] **M4. Clasificar con Claude** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). No mires `nessim.csv`.
   - Entrega: se agregan a `analisis/clasificacion/mark.csv`, con el modelo en la columna `coder`
-- [ ] **M5. Análisis final** según [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). Incluye el kappa entre los 2 AIs, el kappa de cada AI contra lo leído a mano y las 324 repetidas de RQ1. _Necesita M4, M7, N3 y N5._
-  - Entrega: código, `analisis/desacuerdos.csv` (lo que hay que leer a mano), `analisis/resultados.md` y los gráficos en `analisis/graficos/`
+- [ ] **M5. Análisis final** según [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). Incluye el kappa entre los 2 AIs, el desempate con un tercer AI y las 324 repetidas de RQ1. _Necesita M4 y N3._
+  - Entrega: código, `analisis/desacuerdos.csv` (lo que decidió el tercer AI), `analisis/resultados.md` y los gráficos en `analisis/graficos/`
 
 - [ ] **M6. Comparar con otra app**, según la parte de otra app de [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). _Necesita H4, y solo si encontró data que sirva._
   - Entrega: código y `analisis/otra-app.md`
@@ -52,8 +50,8 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `research/fuentes.md` actualizado, con la página de donde sale cada dato. (Nessim: seis textos completos comprobados y dos estudios adicionales; localizadores y limitaciones documentados.)
 - [x] **N2. Clasificar las primeras 100 reseñas** (id 1 a 100), sin hablar con Mark ni ver su archivo. (Nessim: 100 reseñas codificadas de forma independiente con AI en `analisis/clasificacion/nessim.csv`, pendientes de aprobación metodológica de Jaime.)
   - Entrega: `analisis/clasificacion/nessim.csv`
-- [ ] **N5. (Va primero) Leer a mano 75 reseñas**: de la 151 a la 200 y de la 577 a la 601. Sin ver lo que puso ningún AI. Es lo que nos deja decir que una persona comprobó al AI.
-  - Entrega: `analisis/clasificacion/mano_nessim.csv`
+- [x] **N5. Cancelada.** No hay que leer reseñas a mano. Lo que no coincida lo decide un tercer AI en M5.
+  - Entrega: nada.
 - [ ] **N3. Clasificar con ChatGPT** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). _Después de N5._
   - Entrega: se agregan a `analisis/clasificacion/nessim.csv`, con el modelo en una columna `coder`
 - [ ] **N4. Borrador del reporte final** en inglés, siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con introducción, fuentes, método, muestra, ética y límites. Resultados y recomendaciones, cuando esté M5.

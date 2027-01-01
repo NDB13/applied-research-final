@@ -5,9 +5,9 @@ Se decide antes de ver los resultados de la clasificación, para no acomodar las
 ## Preparar
 
 1. Unir los CSV de `clasificacion/` con `data/clave.csv` por `id`.
-2. Medir 3 kappas por código, con las respuestas originales: Claude contra ChatGPT en las 1,105, y cada AI contra las 150 leídas a mano.
-3. Armar `desacuerdos.csv` con las reseñas donde los AIs no coinciden, sin fecha ni estrellas. Una persona decide cada una (reglas en `research/esquema.md`).
-4. Código final: lo leído a mano. Si no se leyó, lo que pusieron los 2 AIs cuando coinciden.
+2. Medir el kappa de cada código entre Claude y ChatGPT en las 1,105, con las respuestas originales.
+3. Armar `desacuerdos.csv` con las reseñas donde los AIs no coinciden, sin fecha ni estrellas. Un tercer AI decide cada una (reglas en `research/esquema.md`).
+4. Código final: lo que digan 2 de 3.
 5. "Antes" es hasta el 8 de febrero de 2026. "Después", desde el 9.
 
 ## Pruebas
@@ -29,7 +29,7 @@ Con cada prueba van los conteos, el porcentaje, p y phi. Con tanta data casi tod
 ## Revisar que aguante
 
 - H1 y H2 con los códigos de cada AI por separado. Si la conclusión cambia, se dice.
-- Si `ads` da menos de .70 contra lo leído a mano, no se usan los códigos de los AIs para H1 y H2 y se avisa a Jaime.
+- Si `ads` da menos de .70 entre los 2 AIs, se aclara la regla y se avisa a Jaime antes de seguir.
 - Sin las reseñas del 28 de febrero al 18 de marzo.
 - Con "antes" hasta el 15 de enero, porque el 16 se avisó que venían los anuncios.
 - Buscar en las 400 al azar si alguna habla de anuncios sin usar nuestras palabras clave.
@@ -41,7 +41,7 @@ Con cada prueba van los conteos, el porcentaje, p y phi. Con tanta data casi tod
 Solo si H4 encuentra data que sirva. Se hace lo mismo en las 2 apps: mismas fechas, mismo mínimo de 5 palabras, misma regla para las repetidas y mismas palabras clave.
 
 - Se compara **cuánto cambió** cada app, no cuál tiene más quejas.
-- Es solo con palabras clave, así que se compara con nuestro conteo por palabras clave y no con lo leído a mano.
+- Es solo con palabras clave, así que se compara con nuestro conteo por palabras clave y no con las reseñas clasificadas.
 - Si la otra app también subió, lo de ChatGPT puede venir de otra cosa. Si no subió, la idea de los anuncios es más creíble, pero sigue sin ser prueba.
 - Hay que decir en qué se diferencian las apps: usuarios, países y precio.
 

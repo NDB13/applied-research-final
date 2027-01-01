@@ -17,7 +17,7 @@ Resumido con nuestras palabras. Se lee antes de tocar el análisis, el reporte o
 | Lo de los que pagan Go, como pregunta exploratoria | Deja de ser un objetivo principal |
 | Explicar cómo se reparten las reseñas | Tabla en `analisis/clasificacion/README.md` |
 | Explicar cómo se resuelven los desacuerdos | "Si no coinciden" en `research/esquema.md` |
-| Explicar cómo se valida lo que clasifica el AI | Se compara con 150 leídas a mano. Pasos 2 a 4 de `analisis/plan-de-analisis.md` |
+| Explicar cómo se valida lo que clasifica el AI | Se comparan 2 AIs distintos y un tercero desempata. No se compara con personas, y el reporte lo dice como límite |
 | Separar 3 cosas: molestia con los anuncios, quejas generales y si el plan vale lo que cuesta | "Las 3 quejas que se confunden" en `research/esquema.md` |
 | No presentar asociaciones como causas, y decir que quien escribe reseñas no representa a todos | Va en el reporte y en los slides |
 | Cuidado al interpretar un aumento tan pequeño | Siempre con conteos, porcentaje y phi |

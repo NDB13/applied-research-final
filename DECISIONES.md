@@ -22,19 +22,19 @@ Solo Jaime cambia este archivo. Los AIs lo leen y lo respetan.
 | Quitar las repetidas del resultado principal y mostrar siempre los 2 | Cambian la conclusión por completo, y el profesor lo pidió |
 | Leer todas las que mencionan anuncios (551) y 400 más al azar | Son tan pocas que en una muestra normal casi no saldrían |
 | Agregar 154 reseñas que dicen "ad" o "no adds" (id 952 a 1105) | Mark vio que la búsqueda no las encontraba. El reporte tiene que decir que se agregaron después del plan |
-| 2 AIs distintos (Claude y ChatGPT) clasifican las 1,105 por separado, y Mark y Nessim leen a mano 150 sin ver esos códigos | En las primeras 100 los AIs coincidieron en 96% en `ads` (kappa .93). Lo leído a mano comprueba que una persona llega a lo mismo |
-| Donde los 2 AIs no coincidan, decide una persona | Así lo dudoso lo resuelve alguien que leyó la reseña |
-| **El reporte dice que esto cambió desde el plan**, donde decía que se leían a mano | Es verdad y el profesor lo va a preguntar |
+| 2 AIs distintos (Claude y ChatGPT) clasifican las 1,105 por separado, sin ver lo del otro | En las primeras 100 los AIs coincidieron en 96% en `ads` (kappa .93). |
+| Donde los 2 AIs no coincidan, decide un tercer AI | Gana lo que digan 2 de 3 |
+| **El reporte dice que esto cambió desde el plan**, donde decía que se leían a mano, y que ninguna persona comprobó a los AIs | Es verdad y el profesor lo va a preguntar |
 | Los que pagan Go, solo como pregunta exploratoria | Casi nadie dice qué plan tiene |
 | Buscar otra app de AI para comparar | No tenemos grupo de control |
 | Clasificar sin ver fecha ni estrellas | Para que nadie acomode la respuesta |
 
 ## Respuestas a M3
 
-1. **Lectura a mano:** la de la tabla de arriba, en vez de 25 reseñas cada uno.
+1. **Lectura a mano:** no se hace. El reporte dice que clasificaron AIs y lo pone como límite.
 2. **`pays`:** se aclara la regla y se mide otra vez con las reseñas nuevas. Si sigue bajo .70, solo se describe y se dice.
 3. **Las 3 reglas nuevas:** aprobadas. Están en `research/esquema.md`.
-4. **Las 324 repetidas:** Mark lee las 10 frases a mano y se cuentan como un grupo. El reporte dice que se clasificaron por frase.
+4. **Las 324 repetidas:** los AIs clasifican las 10 frases y se cuentan como un grupo. El reporte dice que se clasificaron por frase.
 
 ## Lo que le preguntamos al profesor, ya contestado
 
