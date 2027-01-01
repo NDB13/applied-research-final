@@ -50,13 +50,13 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `research/fuentes.md` actualizado, con la página de donde sale cada dato. (Nessim: seis textos completos comprobados y dos estudios adicionales; localizadores y limitaciones documentados.)
 - [x] **N2. Clasificar las primeras 100 reseñas** (id 1 a 100), sin hablar con Mark ni ver su archivo. (Nessim: 100 reseñas codificadas de forma independiente con AI en `analisis/clasificacion/nessim.csv`, pendientes de aprobación metodológica de Jaime.)
   - Entrega: `analisis/clasificacion/nessim.csv`
-- [x] **N5. Cancelada.** No hay que leer reseñas a mano. Lo que no coincida lo decide un tercer AI en M5.
-  - Entrega: nada.
+- [x] **N5. Cancelada, no hay nada que entregar.** Nadie tiene que leer reseñas a mano. Donde los AIs no coincidan, decide un tercer AI en M5.
+  - Entrega: `analisis/clasificacion/mano_nessim.csv`
 - [ ] **N3. Clasificar con ChatGPT** de la 101 a la 1105, con las reglas nuevas de [research/esquema.md](research/esquema.md). _Después de N5._
   - Entrega: se agregan a `analisis/clasificacion/nessim.csv`, con el modelo en una columna `coder`
 - [ ] **N4. Borrador del reporte final** en inglés, siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con introducción, fuentes, método, muestra, ética y límites. Resultados y recomendaciones, cuando esté M5.
   - Entrega: `reporte/reporte-borrador.md`, de 8 a 12 páginas, con un hueco `[M5]` donde falte un número. Nunca un número inventado.
-  - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué.
+  - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué. El borrador ya no habla de validación con personas: se cambia por el tercer AI, y que nadie lo comprobó va en los límites.
 
 ## Henry: contexto, verificación y slides
 
