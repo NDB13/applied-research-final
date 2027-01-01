@@ -107,8 +107,13 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [x] Entregar el plan (Homework 12)
 - [x] Pasar el feedback del profesor al repo
 - [x] Contestar las 4 decisiones que pidió Mark en M3 (están en `DECISIONES.md`)
-- [ ] Aprobar cada pull request
-- [ ] Revisión final del reporte y los slides
+- [x] Primera revisión de la data, muestra, esquema de clasificación y plan de análisis
+- [x] Encontrar la base para comparar con Claude
+- [x] Repetir el análisis final para confirmar los números
+- [x] Lista de métodos de la clase y guía de los slides
+- [ ] **J1. Conexiones con la clase** en el reporte: confirmar o escribir cada `[CLASE: tema]`
+- [ ] **J2. Edición final del reporte:** que suene a una sola persona, con intro, conclusión y APA
+- [ ] **J3. Apertura y cierre de la presentación**, y el hilo entre las 4 partes
 
 ## Al final, los 4
 
