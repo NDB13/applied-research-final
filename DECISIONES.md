@@ -26,7 +26,7 @@ Solo Jaime cambia este archivo. Los AIs lo leen y lo respetan.
 | Donde los 2 AIs no coincidan, decide un tercer AI | Gana lo que digan 2 de 3 |
 | **El reporte dice que esto cambió desde el plan**, donde decía que se leían a mano, y que ninguna persona comprobó a los AIs | Es verdad y el profesor lo va a preguntar |
 | Los que pagan Go, solo como pregunta exploratoria | Casi nadie dice qué plan tiene |
-| Buscar otra app de AI para comparar | No tenemos grupo de control |
+| Comparar con otra app de AI, aunque solo cubra unos meses antes y después del 9 de febrero | No tenemos grupo de control y el profesor lo pidió. A ChatGPT se le ponen las mismas fechas |
 | Clasificar sin ver fecha ni estrellas | Para que nadie acomode la respuesta |
 
 ## Respuestas a M3
@@ -44,4 +44,3 @@ Solo Jaime cambia este archivo. Los AIs lo leen y lo respetan.
 
 ## Por decidir
 
-- [ ] Qué hacer si H4 no encuentra data de otra app

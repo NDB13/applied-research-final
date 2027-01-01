@@ -17,9 +17,7 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 | Primero, todo a la vez | Después | Al final |
 |---|---|---|
-| M4, N3 | M5, M6 | N4 completo |
-| H4, H1, H2, H3 | | H5, H6, H8 |
-| N4 y H7: las partes que no necesitan resultados | | H7 completo |
+| H9 y N4 | M6 y H10 | H6 |
 
 Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes el merge.
 
@@ -41,8 +39,8 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [x] **M5. Análisis final** (Mark: H1 y H2 se cumplen y las repetidas cambian la conclusión. Está en `analisis/resultados.md`) según [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). Incluye el kappa entre los 2 AIs, el desempate con un tercer AI y las 324 repetidas de RQ1. _Necesita M4 y N3._
   - Entrega: código, `analisis/desacuerdos.csv` (lo que decidió el tercer AI), `analisis/resultados.md` y los gráficos en `analisis/graficos/`
 
-- [ ] **M6. Comparar con otra app**, según la parte de otra app de [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md). _Necesita H4, y solo si encontró data que sirva._
-  - Entrega: código y `analisis/otra-app.md`
+- [ ] **M6. Comprobar la comparación con otra app.** Saca los números de H9 con tu propio código, sin mirar el de Henry, y revisa que la conclusión no diga más de lo que dan los datos. _Necesita H9._
+  - Entrega: `analisis/otra-app-verificacion.md`
 
 ## Nessim: fuentes y reporte
 
@@ -57,7 +55,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Nessim: CSV de 1.105 reseñas y resumen de N3 en `analisis/clasificacion/n3-resumen.md`; validador oficial: `BIEN: 1105 resenas`. N5 queda separado, pendiente de revisión de Jaime.
 - [ ] **N4. Borrador del reporte final** en inglés, siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con introducción, fuentes, método, muestra, ética y límites. Resultados y recomendaciones, cuando esté M5.
   - Entrega: `reporte/reporte-borrador.md`, de 8 a 12 páginas, con un hueco `[M5]` donde falte un número. Nunca un número inventado.
-  - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué. El borrador ya no habla de validación con personas: se cambia por el tercer AI, y que nadie lo comprobó va en los límites.
+  - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué. El borrador ya no habla de validación con personas: se cambia por el tercer AI, y que nadie lo comprobó va en los límites. **Ya se puede terminar:** los resultados están en `analisis/resultados.md` y las correcciones, con el texto sugerido, en [reporte/revision.md](reporte/revision.md). La comparación con otra app se agrega cuando esté H9.
 
 ## Henry: contexto, verificación y slides
 
@@ -81,6 +79,25 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Terminada cuando: cada número tiene su fuente en las notas y se revisó cada slide como imagen para ver que nada se monte ni se corte.
 - [x] **H8. Material para practicar.** 20 preguntas difíciles que haría el profesor con su respuesta corta, empezando por las de [PROYECTO.md](PROYECTO.md), y 1 hoja por persona con lo que le toca explicar. _Necesita M5._ (Henry: 20 preguntas y 4 hojas con reparto provisional. Ver `slides/preguntas.md`, `slides/hojas.md`.)
   - Entrega: `slides/preguntas.md` y `slides/hojas.md`
+
+- [ ] **H9. (Va primero) Comparar con otra app.** El profesor lo pidió, así que tiene que quedar hecha. H4 buscó una sola base que cubriera los 2 años, y no hace falta: basta con que cubra unos meses antes y después del 9 de febrero de 2026, si a ChatGPT se le ponen las mismas fechas.
+  - **Base por donde empezar:** [generative-ai-reviews-50k](https://huggingface.co/datasets/jahnavik186/generative-ai-reviews-50k), licencia CC BY-NC 4.0. Trae 10,000 reseñas de cada una: ChatGPT, Claude, Gemini, Copilot y Perplexity, hasta el 31 de marzo de 2026. Las de Perplexity empiezan el 4 de octubre de 2025.
+  - **Confirma primero:** que sean de Google Play, las fechas de cada app y cuántas reseñas quedan antes y después. Si Claude o Gemini cubren los 2 lados, úsalas también. Copilot no sirve de app sin anuncios.
+  - **Compara igual con igual:** mismas fechas, mismas palabras clave y misma regla de repetidas en todas. Esa base solo trae reseñas de 10 palabras o más, así que a ChatGPT se le pone ese mismo mínimo. Usa nuestra data de ChatGPT, y la de esa base para ver si da parecido.
+  - **Clasifica** las que mencionan anuncios con `research/esquema.md` y 2 AIs distintos.
+  - **Reporta** cuánto cambió cada app y la diferencia entre esos cambios, con intervalo de 95%. Repítelo sin el 28 de febrero al 18 de marzo. Si hay menos de 5 casos en alguna casilla, usa Fisher y dilo.
+  - **Di los límites:** solo hay unas 7 semanas de "después", y Perplexity también tuvo anuncios y los fue quitando a finales de 2025. Comprueba eso con una fuente. Ayuda a comparar, pero no prueba la causa.
+  - Entrega: `analisis/otra-app.md`, `analisis/otra-app.py`, 1 gráfico en `analisis/graficos/` y `data/comparacion.md` corregido.
+  - Terminada cuando: hay un número para al menos otra app. Si esta base falla, prueba otra o une 2 y explica por qué. "No encontré" ya no es una entrega.
+- [ ] **H10. Segunda versión de los slides.** Los números están bien. Falta que cuenten mejor la historia:
+  1. **La pregunta principal no puede ser Go.** El profesor dijo que eso es exploratorio, y no sabemos qué plan tiene cada quien. La pregunta es si OpenAI puede confiar en sus reseñas para saber cómo cayeron los anuncios. Go va en la recomendación.
+  2. **Un slide principal** con las 3 barras juntas: 0.12% antes, 0.47% después y 2.63% después con las repetidas. Es lo que más tiene que recordar el profesor. Reemplaza a los 2 gráficos separados.
+  3. **Agosto:** mostrar los 24 meses y no solo 3, para que se vea que es el único mes así.
+  4. **Recomendación en 3 partes:** no decidir solo por las estrellas, quitar las repetidas y seguir las quejas de anuncios cada mes, y probar Go sin anuncios con grupos al azar.
+  5. **Un slide con la comparación de H9** y uno corto con lo que hicieron otras empresas (H3).
+  6. Letra de los gráficos de 14 puntos o más. Sigue siendo un máximo de 10 slides más el apéndice.
+  - Entrega: `slides/presentacion.pptx` actualizado, y `preguntas.md` y `hojas.md` ajustados a los slides nuevos.
+  - Terminada cuando: alguien que no conoce el proyecto entiende la respuesta con solo leer los títulos en orden.
 
 ## Jaime: dirección y revisión
 

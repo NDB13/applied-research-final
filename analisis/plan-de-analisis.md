@@ -36,9 +36,9 @@ Con cada prueba van los conteos, el porcentaje, p y phi. Con tanta data casi tod
 - Solo con las 551 del plan, sin las 154 que se agregaron después.
 - Con el límite de frases repetidas en 10 y en 50, en vez de 20.
 
-## Comparar con otra app (M6)
+## Comparar con otra app (H9 y M6)
 
-Solo si H4 encuentra data que sirva. Se hace lo mismo en las 2 apps: mismas fechas, mismo mínimo de 5 palabras, misma regla para las repetidas y mismas palabras clave.
+Se hace lo mismo en las 2 apps: mismas fechas, mismo mínimo de palabras (10, por la base que se usa), misma regla para las repetidas y mismas palabras clave.
 
 - Se compara **cuánto cambió** cada app, no cuál tiene más quejas.
 - Es solo con palabras clave, así que se compara con nuestro conteo por palabras clave y no con las reseñas clasificadas.

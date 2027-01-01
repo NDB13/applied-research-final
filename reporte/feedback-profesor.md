@@ -12,7 +12,7 @@ Resumido con nuestras palabras. Se lee antes de tocar el análisis, el reporte o
 
 | Qué pidió | Qué hacemos |
 |---|---|
-| Sin grupo de control no se puede decir que fue por los anuncios. Comparar con otra app de AI ayudaría, tomando en cuenta que las apps son distintas | H4 busca la data y M6 hace la comparación |
+| Sin grupo de control no se puede decir que fue por los anuncios. Comparar con otra app de AI ayudaría, tomando en cuenta que las apps son distintas | H9 hace la comparación y M6 la comprueba |
 | Reportar con y sin las repetidas, y explicarlo | RQ1 en `analisis/plan-de-analisis.md` |
 | Lo de los que pagan Go, como pregunta exploratoria | Deja de ser un objetivo principal |
 | Explicar cómo se reparten las reseñas | Tabla en `analisis/clasificacion/README.md` |
