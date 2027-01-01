@@ -34,6 +34,7 @@ Lo clasificaron Claude y ChatGPT, con Gemini para desempatar. Ninguna persona lo
 | [data/revision.md](data/revision.md) | Qué trae la data y qué problemas tiene |
 | [research/esquema.md](research/esquema.md) | Cómo se clasifica cada reseña |
 | [research/metodos-de-clase.md](research/metodos-de-clase.md) | Qué vimos en la clase y dónde se ve en el proyecto |
+| [clases/](clases/) | Las clases transcritas y las láminas |
 | [slides/guia.md](slides/guia.md) | Diseño y contenido de cada slide |
 | [research/fuentes.md](research/fuentes.md) | Fuentes y para qué sirve cada una |
 | [analisis/plan-de-analisis.md](analisis/plan-de-analisis.md) | Qué prueba responde cada hipótesis |

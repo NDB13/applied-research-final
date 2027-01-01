@@ -63,7 +63,7 @@ Jaime revisa primero el resumen, así que tiene que bastar para decidir. Máximo
 2. **Las decisiones las toma Jaime** y están en `DECISIONES.md`. Si crees que una está mal, dilo en tu resumen y sigue.
 3. **Sin encuestas, entrevistas ni focus groups.** Usamos data que ya existe.
 4. **No pongas fechas ni calendarios de trabajo.** Eso lo decide Jaime sobre la marcha. Lo único fijo es la presentación (`BRIEF.md`) y la reunión (`TAREAS.md`).
-5. **Este repo es público.** Nada de correos, teléfonos, notas, contraseñas, API keys, grabaciones ni transcripts de clase.
+5. **Este repo es público.** Nada de correos, teléfonos, notas, contraseñas, API keys ni grabaciones de audio o video. Las clases transcritas están en `clases/`, con permiso del profesor.
 6. **Datos de personas:** antes de subir data con reseñas o comentarios, quita nombres, usuarios, fotos y links a perfiles. En el reporte no se identifica a nadie, aunque el comentario sea público.
 7. **Archivos pesados** (más de 50 MB) no se suben. Se guarda el link, la fecha de descarga y el código que los limpia.
 8. **Cada persona tiene que entender su parte.** El profesor le pregunta a los 4 y eso es parte de la nota. Si tu persona no podría explicarla, la tarea no está terminada.

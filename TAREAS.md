@@ -25,7 +25,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 
 - [ ] **T0. Entender el proyecto.** Tu AI te explica [PROYECTO.md](PROYECTO.md). Si algo no te cuadra, se lo dices a Jaime por WhatsApp. No hace falta subir nada.
 
-- [ ] **T1. Usar las clases.** El proyecto tiene que mostrar lo que aprendimos en el semestre. Jaime les manda un ZIP con todas las clases. Tu AI lee las que te tocan según la tabla de [research/metodos-de-clase.md](research/metodos-de-clase.md) y mejora tu propia entrega con eso: Nessim el reporte, Mark el análisis, Henry los slides. **La dirección del proyecto ya está decidida ahí y no cambia.**
+- [ ] **T1. Usar las clases.** El proyecto tiene que mostrar lo que aprendimos en el semestre. Todas las clases están en [clases/](clases/). Tu AI lee las que te tocan según la tabla de [research/metodos-de-clase.md](research/metodos-de-clase.md) y mejora tu propia entrega con eso: Nessim el reporte, Mark el análisis, Henry los slides. **La dirección del proyecto ya está decidida ahí y no cambia.**
   - Entrega: no es un archivo aparte. En el pull request de tu entrega, pon de 3 a 6 líneas: qué tomaste de qué clase y dónde quedó.
 
 ## Mark: data y análisis

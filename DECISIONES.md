@@ -11,7 +11,7 @@ Solo Jaime cambia este archivo. Los AIs lo leen y lo respetan.
 - El trabajo pesado se reparte entre los demás.
 - El plan ya se entregó, con los cambios de Mark. El feedback está en [reporte/feedback-profesor.md](reporte/feedback-profesor.md).
 - El proyecto es el cierre del semestre: tiene que usar los métodos de la clase y que se note. La lista está en [research/metodos-de-clase.md](research/metodos-de-clase.md).
-- Las transcripciones de las clases se comparten fuera de este repo, porque es público.
+- Las clases transcritas están en [clases/](clases/), con permiso del profesor.
 - La comparación principal es ChatGPT contra Claude. Perplexity va de segunda.
 - Se declara con honestidad el uso de AI de los 4.
 
