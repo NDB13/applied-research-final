@@ -76,7 +76,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Entrega: `analisis/repeticion.py` y `analisis/repeticion.md`, con cada número lado a lado y si coincide.
 - [ ] **H6. Revisar el reporte.** Cada número contra `analisis/resultados.md`, cada cita contra `research/fuentes.md`, y el formato APA 7. No cambies el texto. _Necesita N4._
   - Entrega: `reporte/revision.md`. Lista de errores con la frase exacta, qué está mal y cómo quedaría.
-- [ ] **H7. Slides**, solo con números que estén en `analisis/`, y siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con la estructura, los títulos, el problema, el método y agosto, que salen de `data/revision.md`. Los resultados se ponen cuando esté M5.
+- [x] **H7. Slides**, solo con números que estén en `analisis/`, y siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con la estructura, los títulos, el problema, el método y agosto, que salen de `data/revision.md`. Los resultados se ponen cuando esté M5. (Henry: 10 diapositivas y 4 de apéndice con notas. Usa el PR 11. Ver `slides/presentacion.pptx`.)
   - Entrega: `slides/presentacion.pptx`, máximo 10 slides más el apéndice, con notas de lo que se dice en cada uno.
   - Terminada cuando: cada número tiene su fuente en las notas y se revisó cada slide como imagen para ver que nada se monte ni se corte.
 - [ ] **H8. Material para practicar.** 20 preguntas difíciles que haría el profesor con su respuesta corta, empezando por las de [PROYECTO.md](PROYECTO.md), y 1 hoja por persona con lo que le toca explicar. _Necesita M5._
