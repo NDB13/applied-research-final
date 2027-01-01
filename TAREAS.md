@@ -17,13 +17,24 @@ Al terminar: `- [x] tarea (Nombre: 1 línea de qué quedó y dónde)`
 
 | Primero, todo a la vez | Después | Al final |
 |---|---|---|
-| H9 y N4 | M6 y H10 | H6 |
+| T1, H9, N4, M7 y H10 | M6 | H6 |
 
 Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes el merge.
 
 ## Todos
 
 - [ ] **T0. Entender el proyecto.** Tu AI te explica [PROYECTO.md](PROYECTO.md). Si algo no te cuadra, se lo dices a Jaime por WhatsApp. No hace falta subir nada.
+
+- [ ] **T1. Revisar las clases.** El proyecto tiene que mostrar lo que aprendimos en el semestre. Jaime les manda un ZIP con todas las clases transcritas. Tu AI lee completas las que te tocan, las compara con [research/metodos-de-clase.md](research/metodos-de-clase.md) y con lo que ya está hecho, y dice qué falta.
+
+  | Quién | Clases del ZIP |
+  |---|---|
+  | **Nessim** | 09-03 a 10-20 y láminas de las semanas 1 a 7: problema, ética, sesgos, cualitativo |
+  | **Mark** | 10-27 a 12-3 y láminas de las semanas 8 a 10: muestreo, medición, estadística, chi-square, sentimiento |
+  | **Henry** | 11-19 y 12-15 a 12-22: visualización, redes sociales, ética de AI, cómo presentar |
+
+  - Entrega: `research/clase-tu-nombre.md`. Máximo 15 filas, de la más importante a la menos: qué enseñó, cómo se aplica a nuestro estudio, si ya está y en qué slide o sección debería verse. Con tus palabras, sin copiar la transcripción ni nombrar estudiantes.
+  - Después aplica lo tuyo en tu propia entrega: Nessim en el reporte, Mark en el análisis, Henry en los slides.
 
 ## Mark: data y análisis
 
@@ -42,6 +53,9 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [ ] **M6. Comprobar la comparación con otra app.** Saca los números de H9 con tu propio código, sin mirar el de Henry, y revisa que la conclusión no diga más de lo que dan los datos. _Necesita H9._
   - Entrega: `analisis/otra-app-verificacion.md`
 
+- [ ] **M7. Emociones y sentimiento.** Con `emotion` de `analisis/clasificacion/final.csv`: qué emoción muestran las quejas de anuncios comparadas con las otras quejas, y cuántas veces las estrellas y el texto no dicen lo mismo. Tabla cruzada y chi-square si hay casos suficientes. Si son pocos, solo se describe.
+  - Entrega: se agrega a `analisis/resultados.md`, con 1 gráfico en `analisis/graficos/`
+
 ## Nessim: fuentes y reporte
 
 - [x] **N1. Leer completos los artículos** de [research/fuentes.md](research/fuentes.md). Hasta ahora solo se usó el resumen de cada uno. Confirma que lo que decimos es cierto y busca 2 o 3 más, revisados por expertos, sobre anuncios en apps o en AI.
@@ -55,7 +69,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
   - Nessim: CSV de 1.105 reseñas y resumen de N3 en `analisis/clasificacion/n3-resumen.md`; validador oficial: `BIEN: 1105 resenas`. N5 queda separado, pendiente de revisión de Jaime.
 - [ ] **N4. Borrador del reporte final** en inglés, siguiendo [ESTILO.md](ESTILO.md) y [el feedback del profesor](reporte/feedback-profesor.md). **Empieza ya** con introducción, fuentes, método, muestra, ética y límites. Resultados y recomendaciones, cuando esté M5.
   - Entrega: `reporte/reporte-borrador.md`, de 8 a 12 páginas, con un hueco `[M5]` donde falte un número. Nunca un número inventado.
-  - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué. El borrador ya no habla de validación con personas: se cambia por el tercer AI, y que nadie lo comprobó va en los límites. **Ya se puede terminar:** los resultados están en `analisis/resultados.md` y las correcciones, con el texto sugerido, en [reporte/revision.md](reporte/revision.md). La comparación con otra app se agrega cuando esté H9.
+  - Terminada cuando: cada punto de `feedback-profesor.md` tiene su párrafo, y dice qué cambió desde el plan y por qué. El borrador ya no habla de validación con personas: se cambia por el tercer AI, y que nadie lo comprobó va en los límites. **Ya se puede terminar:** los resultados están en `analisis/resultados.md` y las correcciones, con el texto sugerido, en [reporte/revision.md](reporte/revision.md). La comparación con otra app se agrega cuando esté H9. Tiene que cubrir todas las filas con R de [research/metodos-de-clase.md](research/metodos-de-clase.md), aplicadas al caso y sin explicar la teoría. Donde diga `[CLASE: tema]`, propón la frase a partir de la transcripción y deja en el pull request de qué clase sale, para que Jaime la confirme.
 
 ## Henry: contexto, verificación y slides
 
@@ -80,24 +94,21 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [x] **H8. Material para practicar.** 20 preguntas difíciles que haría el profesor con su respuesta corta, empezando por las de [PROYECTO.md](PROYECTO.md), y 1 hoja por persona con lo que le toca explicar. _Necesita M5._ (Henry: 20 preguntas y 4 hojas con reparto provisional. Ver `slides/preguntas.md`, `slides/hojas.md`.)
   - Entrega: `slides/preguntas.md` y `slides/hojas.md`
 
-- [ ] **H9. (Va primero) Comparar con otra app.** El profesor lo pidió, así que tiene que quedar hecha. H4 buscó una sola base que cubriera los 2 años, y no hace falta: basta con que cubra unos meses antes y después del 9 de febrero de 2026, si a ChatGPT se le ponen las mismas fechas.
-  - **Base por donde empezar:** [generative-ai-reviews-50k](https://huggingface.co/datasets/jahnavik186/generative-ai-reviews-50k), licencia CC BY-NC 4.0. Trae 10,000 reseñas de cada una: ChatGPT, Claude, Gemini, Copilot y Perplexity, hasta el 31 de marzo de 2026. Las de Perplexity empiezan el 4 de octubre de 2025.
-  - **Confirma primero:** que sean de Google Play, las fechas de cada app y cuántas reseñas quedan antes y después. Si Claude o Gemini cubren los 2 lados, úsalas también. Copilot no sirve de app sin anuncios.
-  - **Compara igual con igual:** mismas fechas, mismas palabras clave y misma regla de repetidas en todas. Esa base solo trae reseñas de 10 palabras o más, así que a ChatGPT se le pone ese mismo mínimo. Usa nuestra data de ChatGPT, y la de esa base para ver si da parecido.
-  - **Clasifica** las que mencionan anuncios con `research/esquema.md` y 2 AIs distintos.
-  - **Reporta** cuánto cambió cada app y la diferencia entre esos cambios, con intervalo de 95%. Repítelo sin el 28 de febrero al 18 de marzo. Si hay menos de 5 casos en alguna casilla, usa Fisher y dilo.
-  - **Di los límites:** solo hay unas 7 semanas de "después", y Perplexity también tuvo anuncios y los fue quitando a finales de 2025. Comprueba eso con una fuente. Ayuda a comparar, pero no prueba la causa.
+- [ ] **H9. (Va primero) ChatGPT contra Claude.** Claude es el competidor directo y Anthropic prometió que no va a tener anuncios, así que es la mejor comparación. El profesor la pidió y tiene que quedar hecha.
+  - **Base principal:** [generative-ai-reviews-50k](https://huggingface.co/datasets/jahnavik186/generative-ai-reviews-50k), licencia CC BY-NC 4.0. Trae 10,000 reseñas de cada app. Las de **Claude** van del 13 de mayo de 2025 al 31 de marzo de 2026, con el 9 de febrero en el medio.
+  - **Segunda comparación: Perplexity**, en la misma base, desde el 4 de octubre de 2025. Tuvo anuncios y los fue quitando a finales de 2025, así que se explica aparte. Comprueba eso con una fuente.
+  - **Gemini no sirve** porque en esa base empieza el 25 de febrero de 2026. Copilot tampoco, porque tiene anuncios.
+  - **Para ver qué pasó después de marzo**, prueba con las 2 bases de Claude de 2026 que ya encontraste en H4 (junio a julio, y octubre). Compara ChatGPT en esos mismos días. Va como prueba extra, porque son fuentes distintas.
+  - **Confirma primero:** que sean de Google Play y cuántas reseñas de cada app quedan antes y después.
+  - **Compara igual con igual:** mismas fechas, mismas palabras clave y misma regla de repetidas. Esa base solo trae reseñas de 10 palabras o más, así que a ChatGPT se le pone ese mismo mínimo. Usa nuestra data de ChatGPT, y la de esa base para ver si da parecido.
+  - **Clasifica** las que mencionan anuncios con `research/esquema.md` y 2 AIs distintos. En Claude mucha gente puede celebrar que no hay anuncios o compararlo con ChatGPT: eso también es un resultado.
+  - **Reporta** cuánto cambió cada app y la diferencia entre esos cambios, con intervalo de 95%. Repítelo sin el 28 de febrero al 18 de marzo, porque en esos días OpenAI tuvo otra polémica que también pudo mover las reseñas de las 2 apps. Si hay menos de 5 casos en alguna casilla, usa Fisher y dilo.
+  - **Di los límites:** unas 7 semanas de "después" en la base principal, y usuarios distintos en cada app. Ayuda a comparar, no prueba la causa.
   - Entrega: `analisis/otra-app.md`, `analisis/otra-app.py`, 1 gráfico en `analisis/graficos/` y `data/comparacion.md` corregido.
-  - Terminada cuando: hay un número para al menos otra app. Si esta base falla, prueba otra o une 2 y explica por qué. "No encontré" ya no es una entrega.
-- [ ] **H10. Segunda versión de los slides.** Los números están bien. Falta que cuenten mejor la historia:
-  1. **La pregunta principal no puede ser Go.** El profesor dijo que eso es exploratorio, y no sabemos qué plan tiene cada quien. La pregunta es si OpenAI puede confiar en sus reseñas para saber cómo cayeron los anuncios. Go va en la recomendación.
-  2. **Un slide principal** con las 3 barras juntas: 0.12% antes, 0.47% después y 2.63% después con las repetidas. Es lo que más tiene que recordar el profesor. Reemplaza a los 2 gráficos separados.
-  3. **Agosto:** mostrar los 24 meses y no solo 3, para que se vea que es el único mes así.
-  4. **Recomendación en 3 partes:** no decidir solo por las estrellas, quitar las repetidas y seguir las quejas de anuncios cada mes, y probar Go sin anuncios con grupos al azar.
-  5. **Un slide con la comparación de H9** y uno corto con lo que hicieron otras empresas (H3).
-  6. Letra de los gráficos de 14 puntos o más. Sigue siendo un máximo de 10 slides más el apéndice.
-  - Entrega: `slides/presentacion.pptx` actualizado, y `preguntas.md` y `hojas.md` ajustados a los slides nuevos.
-  - Terminada cuando: alguien que no conoce el proyecto entiende la respuesta con solo leer los títulos en orden.
+  - Terminada cuando: hay un número para Claude y otro para ChatGPT en las mismas fechas. Si algo de esta base falla, resuélvelo con otra y explica por qué.
+- [ ] **H10. Versión final de los slides**, hechos de nuevo desde cero con [slides/guia.md](slides/guia.md). Los números ya están bien. Cambian la historia, el diseño y las notas. _Empieza ya. Lo de Claude se pone cuando esté H9._
+  - Entrega: `slides/presentacion.pptx`, y `preguntas.md` y `hojas.md` ajustados a los slides nuevos.
+  - Terminada cuando: pasa la lista completa del final de `slides/guia.md`.
 
 ## Jaime: dirección y revisión
 
