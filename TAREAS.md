@@ -61,7 +61,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 
 ## Henry: contexto, verificación y slides
 
-- [ ] **H4. (Va primero) Buscar data de otra app de AI sin anuncios** para comparar: reseñas de Google Play de Gemini, Claude, Copilot u otra, que cubran de enero de 2025 a finales de 2026. Lo pidió el profesor y de esto depende M6. Lo que ya se revisó está al final de [data/revision.md](data/revision.md).
+- [x] **H4. (Va primero) Buscar data de otra app de AI sin anuncios** para comparar: reseñas de Google Play de Gemini, Claude, Copilot u otra, que cubran de enero de 2025 a finales de 2026. Lo pidió el profesor y de esto depende M6. Lo que ya se revisó está al final de [data/revision.md](data/revision.md). (Henry: ninguna fuente revisada cubre todo el periodo. Ver `data/comparacion.md`.)
   - Entrega: `data/comparacion.md`. Tabla con: link, app, fechas que cubre, cuántas reseñas, licencia, si esa app tuvo anuncios y si sirve o no. Si ninguna sirve, dilo.
 - [ ] **H1. Buscar qué pasó en agosto de 2026.** Hay miles de reseñas de 1 estrella con frases repetidas entre el 3 y el 21 de agosto. ¿Alguna noticia, foro o publicación lo explica? Busca al menos 15 veces con palabras distintas. Si no aparece nada, eso también es un resultado: anota qué buscaste.
   - Entrega: `research/agosto.md`. Tabla con: qué dice, link, frase exacta de la página (menos de 15 palabras) y si explica las reseñas o no.
